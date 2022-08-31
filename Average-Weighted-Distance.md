@@ -1,8 +1,11 @@
 One measure of accessibility is the average distance someone must travel to access good or services. In equity analysis, average distances can be compared across equity groups. The script [distance_indicator.py](https://github.com/psrc/equity-tracker/blob/main/distance_indicator.py) in this repository provides this measure using a technique described below. 
 
 # Usage
-From an Anaconda prompt, change directory to the location of the script and run:
-`python distance_indicator.py`
+An Anaconda virtual environment is included in this repository to allow for consistent usage across platforms. Before running the script the environment should be installed and activated as follows: 
+ - From an Anaconda prompt, change directory to the location of the script
+ - `conda env create -f equity_tracker.yml`
+ - After install is complete: `activate equity_tracker`. You should see (equity_tracker) in the prompt. This indicates that the prompt is using all the libraries associated with the virtual environment.
+ - The script can now be run with `python distance_indicator.py`
 
 # Output
 This script will produce a file in the local working directory titled "distance_indicator.csv." This file provides an average weighted distance (in miles) for 6 equity groups and 6 transit submodes. The table below provides an example of the expected output.

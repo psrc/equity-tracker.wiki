@@ -4,7 +4,7 @@ One measure of accessibility is the average distance someone must travel to acce
 An Anaconda virtual environment is included in this repository to allow for consistent usage across platforms. Before running the script the environment should be installed and activated as follows: 
  - From an Anaconda prompt, change directory to the location of the script
  - `conda env create -f environment.yml`
- - After install is complete: `activate equity_tracker`. You should see (equity_tracker) in the prompt. This indicates that the prompt is using all the libraries associated with the virtual environment.
+ - After install is complete: `conda activate equity_tracker`. You should see (equity_tracker) in the prompt. This indicates that the prompt is using all the libraries associated with the virtual environment.
  - The script can now be run with `python distance_indicator.py`
 
 # Output

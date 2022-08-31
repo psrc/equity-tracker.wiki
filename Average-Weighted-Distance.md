@@ -1,10 +1,15 @@
 One measure of accessibility is the average distance someone must travel to access good or services. In equity analysis, average distances can be compared across equity groups. The script [distance_indicator.py](https://github.com/psrc/equity-tracker/blob/main/distance_indicator.py) in this repository provides this measure using a technique described below. 
 
 # Usage
+### Virtual Environment
 An Anaconda virtual environment is included in this repository to allow for consistent usage across platforms. Before running the script the environment should be installed and activated as follows: 
  - From an Anaconda prompt, change directory to the location of the script
  - `conda env create -f environment.yml`
  - After install is complete: `conda activate equity_tracker`. You should see (equity_tracker) in the prompt. This indicates that the prompt is using all the libraries associated with the virtual environment.
+
+### Elmer Connections
+Python connections to Elmer and ElmerGeo databases require an ODBC driver to connect with SQL. To set this up, [download the ODBC Driver 17 here](https://go.microsoft.com/fwlink/?linkid=2200732) and follow the install instructions, selecting all defaults. \
+
  - The script can now be run with `python distance_indicator.py`
 
 # Output

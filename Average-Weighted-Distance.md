@@ -8,11 +8,20 @@ An Anaconda virtual environment is included in this repository to allow for cons
  - After install is complete: `conda activate equity_tracker`. You should see (equity_tracker) in the prompt. This indicates that the prompt is using all the libraries associated with the virtual environment.
 
 ### Elmer Connections
-Python connections to Elmer and ElmerGeo databases require an ODBC driver to connect with SQL. To set this up, [download the ODBC Driver 17 here](https://go.microsoft.com/fwlink/?linkid=2200732) and follow the install instructions, selecting all defaults. \
+Python connections to Elmer and ElmerGeo databases require an ODBC driver to connect with SQL. To set this up, [download the ODBC Driver 17 here](https://go.microsoft.com/fwlink/?linkid=2200732) and follow the install instructions, selecting all defaults. 
 
- - The script can now be run with `python distance_indicator.py`
+### Input
+The script relies on database tables from Elmer, layers from ElmerGeo, and equity geography definitions specific to the Equity Tracker project. Standard geographic data from ElmerGeo includes 2020 Census block group polygons ("blockgrp2020"), HCT station areas ("hct_station_areas"), and parcel centroids ("parcels_urbansim_2018_pts"). 
 
-# Output
+In its current form, the input "parcels_urbansim.txt" is stored on the network at Y:\Equtiy Tracker\access. This will be available as an Elmer table in the future. This file contains total households per parcel in the Soundcast base year of 2018. 
+
+Another input required which is not available in the databases is the equity geography definitions ("equity_shares.csv"). This file identifies which quintile every block group is in for all equity categories. This file is produced from the [equity_blockgroups.R](https://github.com/psrc/equity-tracker/blob/main/equity_blockgroups.R) script within this repository. The current version of this script is directed to an equity_shares.csv file located on the Y drive in the same location as parcels_urbansim.txt. 
+
+### Script Execution
+From the Anaconda prompt within the equity-tracker repository, the script can now be run with `python distance_indicator.py`. Ensure that the equity_tracker conda environment is activated. 
+
+
+### Output
 This script will produce a file in the local working directory titled "distance_indicator.csv." This file provides an average weighted distance (in miles) for 6 equity groups and 6 transit submodes. The table below provides an example of the expected output.
 
 quintile | wt_avg_miles | access_to | aggregation

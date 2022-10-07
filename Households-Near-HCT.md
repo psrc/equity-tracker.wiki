@@ -17,10 +17,24 @@ From the Anaconda prompt within the equity-tracker repository, the script can no
 
 
 ### Output
-This script will produce a file in the local working directory titled "household_proximity_indicator.csv." This file provides the total number of households within 1/2 mile of HCT stations ("households_in_buffer") for 6 equity groups and 6 transit submodes. The results also include the total number of households ("total_households") within the equity groups to allow a measure of percent of households within the proximity of HCT stations ("household_shares_in_buffer").
+This script will produce a file in the local working directory titled "household_proximity_indicator.csv." This file provides the total number of households within 1/2 mile of HCT stations ("households_in_buffer") for 6 equity groups and 6 transit submodes. The results also include the total number of households ("total_households") within the equity groups to allow a measure of percent of households within the proximity of HCT stations ("household_shares_in_buffer"). The table below shows a partial set of output to be expected.
+
+|aggregation|quintile                     |mode  |households_in_buffer                         |total_households|household_shares_in_buffer|
+|-----------|-----------------------------|------|---------------------------------------------|----------------|--------------------------|
+|poc        |High                         |all_hct|207389                                       |326305          |0.63556795                |
+|poc        |Low                          |all_hct|60128                                        |305583          |0.196764872               |
+|poc        |Low Medium                   |all_hct|114757                                       |322679          |0.355638266               |
+|poc        |Medium                       |all_hct|139167                                       |323639          |0.43000689                |
+|poc        |Medium High                  |all_hct|176385                                       |326420          |0.54036211                |
+|poc        |High                         |light_rail|66611                                        |326305          |0.204137234               |
+|poc        |Low                          |light_rail|7493                                         |305583          |0.024520343               |
+|poc        |Low Medium                   |light_rail|29550                                        |322679          |0.091577078               |
+|poc        |Medium                       |light_rail|42786                                        |323639          |0.132202856               |
+|poc        |Medium High                  |light_rail|52968                                        |326420          |0.162269469               |
 
 
-
+# Calculation Method
+The calculation is based on a simple area buffering of 1/2 mile around each HCT station. Parcel-level data are intersected with the buffers to identify total number of households located on those parcels. These parcels are overlaid and aggregated at the equity geography level (block-groups). Total households are taken from the parcel household totals overlaid on equity geographies, ignoring buffers. 
 
 
 

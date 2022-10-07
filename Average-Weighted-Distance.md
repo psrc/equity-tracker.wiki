@@ -3,7 +3,7 @@ One measure of accessibility is the average distance someone must travel to acce
 # Usage
 ### Virtual Environment
 Activate the 'equity_tracker' Anaconda virtual environment as follows: 
- - `conda env create -f environment.yml`
+ - `conda activate equity_tracker`
 
 ### Input
 The script relies on database tables from Elmer, layers from ElmerGeo, and equity geography definitions specific to the Equity Tracker project. Standard geographic data from ElmerGeo includes 2020 Census block group polygons ("blockgrp2020"), HCT station areas ("hct_station_areas"), and parcel centroids ("parcels_urbansim_2018_pts"). Elmer data tables includes quintile equity geography definitions in the table "equity.blockgroup_shares". This file identifies which quintile every block group is in for all equity categories. This file is produced from the [equity_blockgroups.R](https://github.com/psrc/equity-tracker/blob/main/equity_blockgroups.R) script within this repository. Users can specify which year these quintile defintions are used by the script by changing the `equity_quintiles_year` variable at the top of the [distance_indicator.py](https://github.com/psrc/equity-tracker/blob/main/distance_indicator.py) script.

@@ -16,7 +16,10 @@ From the Anaconda prompt within the equity-tracker repository, the script can no
 
 
 ### Output
-This script will produce a file in the local working directory titled "distance_indicator.csv." This file provides an average weighted distance (in miles) for 6 equity groups and 6 transit submodes. The table below provides an example of the expected output.
+This script will produce 3 files in the local working directory. 
+
+#### distance_indicator.csv
+This file provides an average weighted distance (in miles) for 6 equity groups and 6 transit submodes. The table below provides an example of the expected output.
 
 quintile | wt_avg_miles | access_to | aggregation
 -- | -- | -- | --
@@ -47,6 +50,12 @@ For each of these groups averages are computed for distances to stations/stops f
  - Ferry
  - Passenger Ferry
  - BRT
+
+#### [block_grp_distance_indicator.csv](https://github.com/psrc/equity-tracker/blob/main/distance/block_grp_distance_indicator.csv)
+This file calculates the weighted average distance for all households in each block group. Weights are calculated based on the number of households at each parcel. This is an intermediate input used to produce [average_distance_indicator.csv](https://github.com/psrc/equity-tracker/blob/main/distance/average_distance_indicator.csv)
+
+#### [average_distance_indicator.csv](https://github.com/psrc/equity-tracker/blob/main/distance/average_distance_indicator.csv)
+This file contains the results of [block_grp_distance_indicator.csv](https://github.com/psrc/equity-tracker/blob/main/distance/block_grp_distance_indicator.csv) across the entire region. The results (already weighted on household population at the parcel level) are weighted again by the number of people within an equity definition on a given block group. For comparison the same type of weight is calculated for people *not* in an equity definition. For instance, if Block Group 1 has a total population of 1000 and 700 are included as Low Income and an average distance of 0.5 miles, the weighted distance for that block group is 700*0.5. For the same block group, the weight for people outside that equity group would be 300*0.5 This accounts for variations in equity concentrations across block groups and allows a more direct comparison between people in equity groups compared to people not in equity groups. 
 
 # Calculation Method
 The detailed calculation process can be followed through comments in the [distance_indicator.py](https://github.com/psrc/equity-tracker/blob/main/distance_indicator.py) script, but a brief description is also provided here. 

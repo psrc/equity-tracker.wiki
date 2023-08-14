@@ -13,7 +13,7 @@ Within each thematic folder, you will need to create a subfolder for your partic
 3. **raw-data** [OPTIONAL]: This subfolder is necessary for _tract-level data sets_ that are not available through the agency's Elmer database or accessible through an API. It provides a space to download/save data that may be unique to this project or from a source that requires downloading in the form of CSVs or spreadsheets. 
 
 ### 2. **Clone RMarkdown template scripts** 
-Please navigate to [Equity Tracker data-visualization Github folder](https://github.com/psrc/equity-tracker/tree/main/data-visualization), which includes 4 RMarkdown template scripts:
+Please navigate to Equity Tracker [data-visualization](https://github.com/psrc/equity-tracker/tree/main/data-visualization) Github folder, which includes 4 RMarkdown template scripts:
 
 1. data-gen-pums-template.Rmd 
 2. data-gen-tract-template.Rmd

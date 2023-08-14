@@ -12,7 +12,7 @@ Within each thematic folder, you will need to create a subfolder for your partic
 2. **web-page-html-outputs**: This subfolder is where the HTML versions of the map and 2 charts will be saved. It is necessary to have a separate folder for these outputs so that they can be copied to the website development folder (outside the agency's firewall) after internal review, from which they will directly feed the webpage visuals. 
 3. **raw-data** [OPTIONAL]: This subfolder is necessary for _tract-level data sets_ that are not available through the agency's Elmer database or accessible through an API. It provides a space to download/save data that may be unique to this project or from a source that requires downloading in the form of CSVs or spreadsheets. 
 
-### 2. **Clone RMarkdown template scripts** 
+### 2. **Download RMarkdown template scripts** 
 Please navigate to Equity Tracker [data-visualization](https://github.com/psrc/equity-tracker/tree/main/data-visualization) Github folder, which includes 4 RMarkdown template scripts:
 
 1. data-gen-pums-template.Rmd 
@@ -20,4 +20,9 @@ Please navigate to Equity Tracker [data-visualization](https://github.com/psrc/e
 3. vis-pums-template.Rmd
 4. vis-tract-template.Rmd
 
-Based on the indicator/data source, you will need to decide which template scripts are most applicable. You will ultimately need to choose one of the 'data-gens' scripts and one of the 'vis' scripts - depending on if the indicator/data source is PUMS (person-based) or at the tract level (location-based). Please download and save these two scripts to the appropriate Y drive indicator subfolder (created from the step above). When renmaing the scripts, please follow a the subfolder naming system and include the indicator name (for example, f01-data-gen-median-income). 
+Based on the indicator/data source, you will need to decide which template scripts are most applicable. You will ultimately need to choose one of the 'data-gen' scripts and one of the 'vis' scripts - depending on if the indicator/data source is PUMS (person-based) or at the tract level (location-based). Please download and save these two scripts to the appropriate Y drive indicator subfolder (created from the step above). When renmaing the scripts, please follow a the subfolder naming system and include the indicator name (for example, f01-data-gen-median-income). 
+
+### 3. **data-gen script**
+To create the data used to create the visualizations for your indicator, please go through the template script, editing information and inputs as necessary - this includes pulling in the raw data, checking/transforming data as needed, and renaming folder paths. It may be easiest to go through the template, running each chunk as you go so that you can edit one step at a time. The templates use an indicator/data source as an example and some of the steps included in the template may not be necessary depending on the format of your data. 
+
+The eventual output of this script will be 2 rda files - one that will help create the map and one that will help create the two facet charts. Once the inputs correspond to your indicator/data source you can run the code (Ctlr+Alt+R) and make sure that there are 2 .rda files in the 'Y:\Equity Indicators\X-theme\##-indicator-name\rda-data folder. 

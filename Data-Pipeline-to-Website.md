@@ -13,3 +13,4 @@ Within each thematic folder, you will need to create a subfolder for your partic
 3. **raw-data** [OPTIONAL]: This subfolder is necessary for _tract-level data sets_ that are not available through the agency's Elmer database or accessible through an API. It provides a space to download/save data that may be unique to this project or from a source that requires downloading in the form of CSVs or spreadsheets. 
 
 ### 2. **Clone** 
+data-visualization

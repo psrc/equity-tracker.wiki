@@ -1,5 +1,7 @@
 Welcome to the equity-tracker wiki! This repository contains scripts that create and manage data used in PSRC's Equity Tracker. This wiki covers the scripts below. Use the following setup instructions for all of the scripts below, and see each for details on running the scripts. 
 
+
+# Accessibility and Distance Metrics set up
 ## Virtual Environment
 An Anaconda virtual environment is included in this repository to allow for consistent usage across platforms. Before running any of scripts referenced below, the environment should be installed and activated as follows:
 

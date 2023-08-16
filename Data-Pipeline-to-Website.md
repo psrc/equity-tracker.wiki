@@ -51,16 +51,17 @@ In RStudio, navigate to your renamed 'vis' script and open it. There are 2 purpo
 1. Generate the html outputs for the indicator webapges. These will be 3 separate html outputs (map, facet column chart, line facet chart) that will be stored in the Y:\Equity Indicators\X-theme\X##-indicator-name\webpage-html-outputs folder.
 2. Generate 2 files that will help others review the visuals and the 'Data call outs' and 'Insights & Analysis' sections. These will be in the form of an .html and a .docx - the .html will allow reviewers to interact with the interactive elements of the map and charts, while the .docx will allow reviewers to leave comments/suggestions for the analyst. 
 
-Please go through the template script, editing information and inputs as necessary - this includes pulling in the .rda files, checking/transforming data as needed (hopefully minimally, if any at this step), and renaming folder paths. It may be easiest to go through the template, editing and running each chunk as you go so that you can make changes one step at a time. The templates use an indicator/data source as an example and some of the steps included in the template may not be necessary depending on the format of your data.
+Please go through the script, editing information and inputs as necessary - this includes pulling in the .rda files, checking/transforming data as needed (hopefully minimally, if any at this step), and renaming folder paths. It may be easiest to go through the template, editing and running each chunk as you go so that you can make changes one step at a time. The templates use an indicator/data source as an example and some of the steps included in the template may not be necessary depending on the format of your data.
 
 Draft the 'Data call outs' and 'Insights & Analysis' sections by looking through the output map/charts and exploring the data. This may require some filtering, calculations, and research. The data call outs will be values that stand out or are interesting, while the insights/analysis may include more context or detail. There are places in the RMarkdown to note these findings. Use the template text as an example for some of the types of things you can draft, but it's whatever you think is most interesting after exploring your indicator/data source.
 
 Once the all of the inputs correspond to your indicator/data source (make sure the directories and the variable names are correct), you can knit the code. This needs to happen twice - once to generate the .html file and once to generate the .docx file. 
 
-* HTML: around line 50 comment out the code: `output_type <- "word"` and 'Knit to HTML' 
-* DOCX: aroudn line 51 comment out the code: `output_type <- "html"` and 'Knit to Word'
+* **HTML**: around line 50 comment out the code: `output_type <- "word"` and 'Knit to HTML' 
+* **DOCX**: around line 51 comment out the code: `output_type <- "html"` and 'Knit to Word'
 
 Make sure that these 2 output files are located in the GitHub\equity-tracker\data-visualization\tracker-webpage-content\X-theme\X##-indicator-name folder. 
 
 
 ### 5. **Organize files** (RStudio)
+This is a two step process which is located at the end of the 'vis' script

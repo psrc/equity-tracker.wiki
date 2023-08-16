@@ -71,4 +71,6 @@ This is a two step process which is located at the end of the 'vis' script:
 
 At the top of these RMarkdown code chunks, they have `include=FALSE, eval=FALSE` so that they do not automatically run when knitting to .html and .docx. As a result, they need to be run once the script has been knit. 
 
-To make sure that the first step (GitHub > Y drive) 
+To make sure that the first step (GitHub > Y drive) worked as it should, please check two locations. 
+* GitHub\equity-tracker\data-visualization\tracker-webpage-content\X-theme\X##-indicator-name - should only have 
+* 

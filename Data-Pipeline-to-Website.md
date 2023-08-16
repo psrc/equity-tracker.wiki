@@ -64,4 +64,9 @@ Make sure that these 2 output files are located in the GitHub\equity-tracker\dat
 
 
 ### 5. **Organize files** (RStudio)
-This is a two step process which is located at the end of the 'vis' script
+This is a two step process which is located at the end of the 'vis' script:
+
+1. Copy files from GitHub to the Y drive. The first part of this code is for copying the .html and .docx files from GitHub where they were knitted, to the Y drive so that reviewers have access to them on the network. The second part of this code is removing all of the files from GitHub so that the only things that remain are the .Rmd files. This second part is mostly to keep GitHub clean so that the outputs are saved in distinct places. 
+2. Copy files from Y drive to the website development folder. This step ensures that the visuals are available to be embedded in the webpages. This additional intermediate step is necessary because the webpages can't access items on the network (behind the firewall) and it provides an intermediate way to control what is visible on the webpage. Once the visuals are on the website development folder, they will update on the webpages because the file paths are directly embedded in the iframe. 
+
+At the top of these RMarkdown code chunks, they have `include=FALSE, eval=FALSE` so that they do not automatically run when knitting to .html and .docx. As a result, they need to be run once the script has been knit. 

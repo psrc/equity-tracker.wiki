@@ -17,7 +17,7 @@ Within each thematic folder, you will need to create a subfolder for your partic
 Please navigate to the Equity Tracker (https://github.com/psrc/equity-tracker) Github folder and clone the code to your local directory of choice. Through your file explorer window, set up your directory structure for the code in the correct thematic folder - this requires setting up an indicator folder similar to the one you set up in the Y drive (Y:\Equity Indicators\tracker-webpage-content). _For example, C:\GitHub\equity-tracker\data-visualization\tracker-webpage-content\f-economy\f01-median-income._ This does not require any of the internal folders you created in the Y drive, like 'rda-data' because this is where we will be storing the code. 
 
 
-### 3. **Copy/rename RMarkdown template scripts** 
+### 3. **Copy/rename RMarkdown template scripts** (file explorer)
 Within the GitHub\equity-tracker\data-visualization folder, copy the necessary template files to the indicator sub-folder you just created. There are 4 main RMarkdown template scripts to choose from:
 
 * data-gen-pums-template.Rmd 
@@ -29,11 +29,16 @@ Based on the indicator/data source, you will need to decide which template scrip
 
 When renmaing the scripts, please follow a the subfolder naming system and include the indicator name (for example, f01-data-gen-median-income.Rmd and f01-vis-median-income.Rmd). 
 
-### 4. **Copy/rename RMarkdown template scripts** 
+
+### 4. **Set up RMarkdown files** (RStudio)
+Open RStudio and navigate: File > New Project. Select 'Existing Directory' and set to equity-tracker\data-visualization. In RStudio, navigate to your 'data-gen' script and open it.
 
 
-### 3. **data-gen script**
-There are 2 purposes to this script: 
+### 5. **Set up RMarkdown files** (RStudio)
+Open RStudio and navigate: File > New Project. Select 'Existing Directory' and set to equity-tracker\data-visualization.  
+
+#### 6. **data-gen script** 
+In RStudio, navigate to your 'data-gen' script and open it and start modifying - chunk by chunk. There are 2 purposes to this script: 
 
 1. Become familiar with the data source to understand how the data set is formatted and what information is available. In addition to exploring the data, this code is also included to check for any issues or concerns by generating basic descriptive stats, visualizing the spread of the values, and examining potential outliers.
 2. Create the final data sets used to create the visualizations for your indicator. This may require transforming the data (cleaning, aggregating, calculating, pivoting) so that it is in its final version and ready to use in the 'vis' script. 

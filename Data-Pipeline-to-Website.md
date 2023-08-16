@@ -34,7 +34,7 @@ When renmaing the scripts, please follow a the subfolder naming system and inclu
 Open RStudio and navigate: File > New Project. Select 'Existing Directory' and set to equity-tracker\data-visualization.
 
 
-#### 5. **data-gen script** (RStudio)
+#### 4a. **data-gen script** (RStudio)
 In RStudio, navigate to your renamed 'data-gen' script and open it. There are 2 purposes to this script: 
 
 1. Become familiar with the data source to understand how the data set is formatted and what information is available. In addition to exploring the data, this code is also included to check for any issues or concerns by generating basic descriptive stats, visualizing the spread of the values, and examining potential outliers.
@@ -45,7 +45,7 @@ Please go through the template script, editing information and inputs as necessa
 The eventual output of this script will be 2 .rda files - one that will help create the map and one that will help create the two facet charts. Once the all of the inputs correspond to your indicator/data source (make sure the directories and the variable names are correct), you can run the code (_Ctlr+Alt+R_). I would recommend running the code and **not** knitting it. Make sure that there are 2 .rda files in the 'Y:\Equity Indicators\X-theme\X##-indicator-name\rda-data folder. 
 
 
-#### 6. **vis script** (RStudio)
+#### 4b. **vis script** (RStudio)
 In RStudio, navigate to your renamed 'vis' script and open it. There are 2 purposes to this script: 
 
 1. Generate the html outputs for the indicator webapges. These will be 3 separate html outputs (map, facet column chart, line facet chart) that will be stored in the Y:\Equity Indicators\X-theme\X##-indicator-name\webpage-html-outputs folder.
@@ -61,3 +61,6 @@ Once the all of the inputs correspond to your indicator/data source (make sure t
 * DOCX: aroudn line 51 comment out the code: `output_type <- "html"` and 'Knit to Word'
 
 Make sure that these 2 output files are located in the GitHub\equity-tracker\data-visualization\tracker-webpage-content\X-theme\X##-indicator-name folder. 
+
+
+### 5. **Organize files** (RStudio)

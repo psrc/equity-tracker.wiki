@@ -64,13 +64,15 @@ Make sure that these 2 output files are located in the GitHub\equity-tracker\dat
 
 
 ### 5. **Organize files** (RStudio)
-This is a two step process which is located at the end of the 'vis' script:
+This is a two step process. The chunks for each step are located at the end of the 'vis' script:
 
-1. Copy files from GitHub to the Y drive. The first part of this code is for copying the .html and .docx files from GitHub where they were knitted, to the Y drive so that reviewers have access to them on the network. The second part of this code is removing all of the files from GitHub so that the only things that remain are the .Rmd files. This second part is mostly to keep GitHub clean so that the outputs are saved in distinct places. 
-2. Copy files from Y drive to the website development folder. This step ensures that the visuals are available to be embedded in the webpages. This additional intermediate step is necessary because the webpages can't access items on the network (behind the firewall) and it provides an intermediate way to control what is visible on the webpage. Once the visuals are on the website development folder, they will update on the webpages because the file paths are directly embedded in the iframe. 
+1. Copy files from GitHub to the Y drive. The first part of this code is for copying the .html and .docx files from GitHub where they were knitted, to the Y drive so that reviewers can access them on the network. The second part of this code is removing all of the files from GitHub so that the only things that remain are the .Rmd files. This second part is mostly to keep GitHub clean so that the various outputs are saved in distinct places. 
+2. Copy files from Y drive to the website development folder. This step ensures that the visuals can be embedded in the webpages. This additional intermediate step is necessary because the webpages can't access items on the network (behind the firewall) and it provides an intermediate way to control what is visible on the webpage. Once the visuals are on the website development folder, they will automatically update on the webpages because the file paths are directly embedded in the iframe. 
 
-At the top of these RMarkdown code chunks, they have `include=FALSE, eval=FALSE` so that they do not automatically run when knitting to .html and .docx. As a result, they need to be run once the script has been knit. 
+At the top of these RMarkdown code chunks, they have `include=FALSE, eval=FALSE` so that they do not automatically run when knitting to .html and .docx. As a result, these two code chunks will need to be run separately once the script has been knit. 
 
 To make sure that the first step (GitHub > Y drive) worked as it should, please check two locations. 
-* GitHub\equity-tracker\data-visualization\tracker-webpage-content\X-theme\X##-indicator-name - should only have 
-* 
+* _GitHub\equity-tracker\data-visualization\tracker-webpage-content\X-theme\X##-indicator-name_ - should have the two RMarkdown files (data-gen and vis)
+* _Y:\Equity Indicators\X-theme\X##-indicator-name_ - should have .html and .docx files with the same naming structure as the RMarkdown file
+
+Unfortunately, without access to the website development folder, you will be unable to check that the second step worked (Y drive > website development folder) because the permissions are limited. The folder structure in this directory is similar to the one on the Y drive, so as long as the `theme_dir` folder is set up correctly (as described above), the process should run smoothly. If you want to confirm, please contact Mary with the indicator that you're working on.

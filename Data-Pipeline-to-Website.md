@@ -3,7 +3,7 @@ This describes how to go from raw data source to data visualization to put on th
 ***
 
 ### 1. **Set up the network folders and subfolders** (file explorer)
-We are organizing the 'Y:\Equity Indicators\tracker-webpage-content' folder into thematic subfolders. They are labeled alphabetically in the order in which they appear in VISION 2050.
+We are organizing the 'Y:\Equity Indicators\tracker-webpage-content' folder into thematic subfolders. They are ordered by letters to reflect the same sequence as in [VISION 2050](https://www.psrc.org/media/1723).
 
 For these next steps you should have permission to write to 'Y:\Equity Indicators' (if you don't have permission, you will be unable to create the necessary subfolders, will receive an error message, and will need to contact Piset.)_
 
@@ -27,7 +27,7 @@ Within the GitHub\equity-tracker\data-visualization folder, copy the necessary t
 
 Based on the indicator/data source, you will need to decide which template scripts are most applicable. You will ultimately need to choose one of the 'data-gen' scripts and one of the 'vis' scripts - depending on if the indicator/data source is PUMS (person-based) or at the tract level (location-based). 
 
-When renmaing the scripts, please follow a the subfolder naming system and include the indicator name (for example, f01-data-gen-median-income.Rmd and f01-vis-median-income.Rmd). 
+When renaming the scripts, please follow a the subfolder naming system and include the indicator name (for example, f01-data-gen-median-income.Rmd and f01-vis-median-income.Rmd). 
 
 
 ### 4. **Set up RMarkdown files** (RStudio)
@@ -40,7 +40,7 @@ In RStudio, navigate to your renamed 'data-gen' script and open it. There are 2 
 1. Become familiar with the data source to understand how the data set is formatted and what information is available. In addition to exploring the data, this code is also included to check for any issues or concerns by generating basic descriptive stats, visualizing the spread of the values, and examining potential outliers.
 2. Create the final data sets used to create the visualizations for your indicator. This may require transforming the data (cleaning, aggregating, calculating, pivoting) so that it is in its final version and ready to use in the 'vis' script. 
 
-Please go through the script, editing information and inputs as necessary - this includes pulling in the raw data, checking/transforming data as needed, and renaming folder paths. It may be easiest to go through the template, editing and running each chunk as you go so that you can make changes one step at a time. The templates use an indicator/data source as an example and some of the steps included in the template may not be necessary depending on the format of your data. For example, the life expectancy values are weighted by population numbers. If the indicator/data source already normalizes the values in some way, this step is unecessary and the chunks related to weighting can be commented out/removed. 
+Please go through the script, editing information and inputs as necessary - this includes pulling in the raw data, checking/transforming data as needed, and renaming folder paths. It may be easiest to go through the template, editing and running each chunk as you go so that you can make changes one step at a time. The templates use an indicator/data source as an example and some of the steps included in the template may not be necessary depending on the format of your data. For example, the life expectancy values are weighted by population numbers. If the indicator/data source already normalizes the values in some way, this step is unecessary and the chunks related to weighting can be commented out/removed. If you are unsure whether a step is needed or not for your indicator/data source, then please check with Brian or Mary.
 
 The eventual output of this script will be 2 .rda files - one that will help create the map and one that will help create the two facet charts. Once the all of the inputs correspond to your indicator/data source (make sure the directories and the variable names are correct), you can run the code (_Ctlr+Alt+R_). I would recommend running the code and **not** knitting it. Make sure that there are 2 .rda files in the 'Y:\Equity Indicators\X-theme\X##-indicator-name\rda-data folder. 
 
@@ -67,7 +67,7 @@ Make sure that these 2 output files are located in the GitHub\equity-tracker\dat
 This is a two step process. The chunks for each step are located at the end of the 'vis' script:
 
 1. Copy files from GitHub to the Y drive. The first part of this code is for copying the .html and .docx files from GitHub where they were knitted, to the Y drive so that reviewers can access them on the network. The second part of this code is removing all of the files from GitHub so that the only things that remain are the .Rmd files. This second part is mostly to keep GitHub clean so that the various outputs are saved in distinct places. 
-2. Copy files from Y drive to the website development folder. This step ensures that the visuals can be embedded in the webpages. This additional intermediate step is necessary because the webpages can't access items on the network (behind the firewall) and it provides an intermediate way to control what is visible on the webpage. Once the visuals are on the website development folder, they will automatically update on the webpages because the file paths are directly embedded in the iframe. 
+2. Copy files from Y drive to the website development folder (outside the agency's firewall). This step ensures that the visuals can be embedded in the webpages. This additional intermediate step is necessary because the webpages can't access items on the network (behind the firewall) and it provides an intermediate way to control what is visible on the webpage. Once the visuals are on the website development folder, they will automatically update on the webpages because the file paths are directly embedded in the iframe. 
 
 At the top of these RMarkdown code chunks, they have `include=FALSE, eval=FALSE` so that they do not automatically run when knitting to .html and .docx. As a result, these two code chunks will need to be run separately once the script has been knit. 
 
@@ -75,4 +75,4 @@ To make sure that the first step (GitHub > Y drive) worked as it should, please 
 * _GitHub\equity-tracker\data-visualization\tracker-webpage-content\X-theme\X##-indicator-name_ - should have the two RMarkdown files (data-gen and vis)
 * _Y:\Equity Indicators\X-theme\X##-indicator-name_ - should have .html and .docx files with the same naming structure as the RMarkdown file
 
-Unfortunately, without access to the website development folder, you will be unable to check that the second step worked (Y drive > website development folder) because the permissions are limited. The folder structure in this directory is similar to the one on the Y drive, so as long as the `theme_dir` folder is set up correctly (as described above), the process should run smoothly. If you want to confirm, please contact Mary with the indicator that you're working on.
+Unfortunately, without access to the website development folder (oustide the agency's firewall), you will be unable to check that the second step worked (Y drive > website development folder) because the permissions are limited. The folder structure in this directory is similar to the one on the Y drive, so as long as the `theme_dir` folder is set up correctly (as described above), the process should run smoothly. If you want to confirm, please contact Mary with the indicator that you're working on.

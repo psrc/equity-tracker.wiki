@@ -2,7 +2,7 @@ This describes how to go from raw data source to data visualization to put on th
 
 ***
 
-### 1. **Set up the network folders and subfolders.** (file explorer)
+### 1. **Set up the network folders and subfolders** (file explorer)
 We are organizing the 'Y:\Equity Indicators\tracker-webpage-content' folder into thematic subfolders. They are labeled alphabetically in the order in which they appear in VISION 2050.
 
 _For these next steps you should have permission to write to 'Y:\Equity Indicators' (if you don't have permission, you will be unable to create the necessary subfolders, will receive an error message, and will need to contact Piset._

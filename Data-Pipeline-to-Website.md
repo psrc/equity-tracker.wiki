@@ -5,7 +5,7 @@ This describes how to go from raw data source to data visualization to put on th
 ### 1. **Set up the network folders and subfolders** (file explorer)
 We are organizing the 'Y:\Equity Indicators\tracker-webpage-content' folder into thematic subfolders. They are labeled alphabetically in the order in which they appear in VISION 2050.
 
-_For these next steps you should have permission to write to 'Y:\Equity Indicators' (if you don't have permission, you will be unable to create the necessary subfolders, will receive an error message, and will need to contact Piset.)
+_For these next steps you should have permission to write to 'Y:\Equity Indicators' (if you don't have permission, you will be unable to create the necessary subfolders, will receive an error message, and will need to contact Piset.)_
 
 Within each thematic folder, you will need to create a subfolder for your particular indicator, with the following format: X##-indicator-name. The first part of the folder will include the corresponding letter, then the numbering system will start at 01, and the indicator should be spelled out for clarity with hyphens if it is multiple words (for example, f01-median-income). The indicators will be loosely ordered based on their relevance. Within each of the indicator folders you will need to create two or three subfolders, depending on the indicator/data source:
 1. **rda-data**: This subfolder is an intermediate location for the R data files, which will be generated from the 'data-gen' script and loaded/used in the 'vis' script. There will be two .rda files after running the 'data-gen' script - one for creating the map and the other for creating the facet column and facet line charts. 

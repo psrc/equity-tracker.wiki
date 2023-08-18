@@ -14,7 +14,7 @@ Within each thematic folder, you will need to create a subfolder for your partic
 
 
 ### 2. **Clone GitHub repository** (GitHub)
-Please navigate to the Equity Tracker (https://github.com/psrc/equity-tracker) GitHub folder and clone the code to your local directory of choice. Through your file explorer window, set up your directory structure for the code in the correct thematic folder - this requires setting up an indicator folder similar to the one you set up in the Y drive (Y:\Equity Indicators\tracker-webpage-content). _For example, C:\GitHub\equity-tracker\data-visualization\tracker-webpage-content\f-economy\f01-median-income._ This does not require any of the internal folders you created in the Y drive, like 'rda-data' because this is where we will be storing the code. 
+Please navigate to the Equity Tracker (https://github.com/psrc/equity-tracker) GitHub folder and clone the code to your local directory of choice. Through your file explorer window, set up your directory structure for the code by creating (if not already existing) the correctly formatted thematic and indicator folders - similar to the one you set up in the Y drive (Y:\Equity Indicators\tracker-webpage-content). _For example, C:\GitHub\equity-tracker\data-visualization\tracker-webpage-content\f-economy\f01-median-income._ This does not require any of the internal folders you created in the Y drive, like 'rda-data' because this is where we will be storing the code. 
 
 
 ### 3. **Copy/rename RMarkdown template scripts** (file explorer)

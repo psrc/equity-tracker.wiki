@@ -1,4 +1,4 @@
-This describes how to go from raw data source to data visualization to put on the website.
+This describes how to go from raw data source to data visualization to put on the website. If there is any confusion, please reach out to Mary for clarification. Suggestions to make the instructions clearer are always welcome.
 
 ***
 

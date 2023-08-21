@@ -64,7 +64,7 @@ Make sure that these 2 output files are located in the GitHub\equity-tracker\dat
 
 
 ### 5. **Organize files** (RStudio)
-This is a two step process. *In order for all of the paths to be correct, the script also needs to be run fully at least once before this step. After knitting to html to word, run the script (_Ctlr+Alt+R_).**
+This is a two step process.
  
 The chunks for each step are located at the end of the 'vis' script:
 

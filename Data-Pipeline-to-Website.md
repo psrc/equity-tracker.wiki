@@ -78,3 +78,26 @@ To make sure that the first step (GitHub > Y drive) worked as it should, please 
 * _Y:\Equity Indicators\X-theme\X##-indicator-name_ - should have .html and .docx files with the same naming structure as the RMarkdown file
 
 Unfortunately, without access to the website development folder (oustide the agency's firewall), you will be unable to check that the second step worked (Y drive > website development folder) because the permissions are limited. The folder structure in this directory is similar to the one on the Y drive, so as long as the `theme_dir` folder is set up correctly (as described above), the process should run smoothly. If you want to confirm, please contact Mary with the indicator that you're working on.
+
+***
+
+### g. **OPTIONAL: Check folders/files** (file explorer)
+If you would like to make sure that the files are saved/stored in the correct places, you can run one more check of the two primary file locations:
+
+_GitHub\equity-tracker\data-visualization\tracker-webpage-content\X-theme\X##-indicator-name_
+* data-gen.Rmd
+* vis.Rmd
+* files folder
+
+_Y:\Equity Indicators\X-theme\X##-indicator-name_
+* raw-data (depending on indicator/data source) 
+* rda-data folder
+    * data.rda
+    * map-data.rda
+* webpage-html-outputs folder
+    * column.html
+    * line.html
+    * map.html
+    * files folder
+* vis.docx
+* vis.html

@@ -81,7 +81,7 @@ Unfortunately, without access to the website development folder (oustide the age
 
 ***
 
-### g. **OPTIONAL: Check folders/files** (file explorer)
+### g. _**OPTIONAL: Check folders/files** (file explorer)_
 If you would like to make sure that the files are saved/stored in the correct places, you can run one more check of the two primary file locations:
 
 _GitHub\equity-tracker\data-visualization\tracker-webpage-content\X-theme\X##-indicator-name_

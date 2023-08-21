@@ -30,7 +30,7 @@ Based on the indicator/data source, you will need to decide which template scrip
 When renaming the scripts, please follow a the subfolder naming system and include the indicator name (for example, f01-data-gen-median-income.Rmd and f01-vis-median-income.Rmd). 
 
 
-### 4. **Set up RMarkdown files** (RStudio)
+### 4. **Set up and knit RMarkdown files** (RStudio)
 Open RStudio and navigate: File > New Project. Select 'Existing Directory' and browse/set to equity-tracker\data-visualization.
 
 

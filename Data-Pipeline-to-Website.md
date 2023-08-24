@@ -81,7 +81,7 @@ Unfortunately, without access to the website development folder (oustide the age
 
 ***
 
-### g. _**OPTIONAL: Check folders/files** (file explorer)_
+### 5.5. _**OPTIONAL: Check folders/files** (file explorer)_
 If you would like to make sure that the files are saved/stored in the correct places, you can run one more check of the two primary file locations:
 
 _GitHub\equity-tracker\data-visualization\tracker-webpage-content\X-theme\X##-indicator-name_
@@ -101,3 +101,10 @@ _Y:\Equity Indicators\X-theme\X##-indicator-name_
     * files folder
 * vis.docx
 * vis.html
+
+***
+
+### 6. **Incorporate edits from review** (RStudio)
+Based on the reviewer's comments, you may need to edit your visuals (map or charts). In order to do this, you need to re-knit your vis script. If the reviewer comments are text-based edits, you do not need to re-knit your vis script because the webpage developer will use the tracked changes in the word document to populate the webpage. 
+
+If you need to recreate any of the visuals, you should knit it as HTML [comment out the code: `output_type <- "word"` and 'Knit to HTML']. If you knit it as a .docx, this will save over all of the reviewer's comments. 

@@ -11,5 +11,7 @@ This is a warning message you are likely getting when trying to run/knit the 'vi
 ### 2. challenges when you 'run' chunks with chart functions
 This issue is because the source code for the chart functions that you refer to around lines 330 (tract-template) or 340 (pums-template) is dependent on knitting - relying on the code at line 22 (both templates). If you wish to run the code to see the visualizations before you knit the full HTML or DOCX files, you will need to adjust the source code by using the full GitHub address (which is unique to your file directory system). 
 
+Once you've added the full path to `equity-tracker-chart-functions.R` (likely including your C drive), you can comment out the shortened `source('equity-tracker-chart-functions.R')` and run the full chunk. If you do this, remember to un-comment the shorted source code before you knit the RMarkdown to generate the HTML and DOCX. An alternative would be to run this code chunk line by line, skipping over the shorted source code. _This may be confusing - reach out if you still need clarification._
+
 ### 3. `Adding missing grouping variables...object 'chart' not found`
 This is an error message that is not allowing you to run/knit the 'vis' script. It is likely because of the way in which the data frame is formatted. To resolve this issue you will have to return to the 'data-gen' script and check to see how you transformed your data before saving it as an .rda. 

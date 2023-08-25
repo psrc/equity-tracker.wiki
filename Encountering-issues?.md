@@ -5,7 +5,7 @@ On this page we are documenting issues that we've run into while adapting the 'd
 ### 1. 
 
 ## **vis** script
-### 1. `Warning: e_axis_formatter` breaks the plot in RStudio`
+### 1. `Warning: e_axis_formatter breaks the plot in RStudio`
 This is a warning message you are likely getting when trying to run/knit the 'vis' script. It shouldn't cause any issues - just a warning in RStudio. You can ignore this for now.
 
 ### 2. challenges when you 'run' chunks with chart functions

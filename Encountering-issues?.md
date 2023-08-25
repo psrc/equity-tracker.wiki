@@ -8,7 +8,7 @@ On this page we are documenting issues that we've run into while adapting the 'd
 ### 1. `Warning: e_axis_formatter` breaks the plot in RStudio`
 This is a warning message you are likely getting when trying to run/knit the 'vis' script. It shouldn't cause any issues - just a warning in RStudio. You can ignore this for now.
 
-### 2. challenges when you 'Run' chunks with chart functions
+### 2. challenges when you 'run' chunks with chart functions
 This issue is because the source code for the chart functions that you refer to around lines 330 (tract-template) or 340 (pums-template) is dependent on knitting - relying on the code at line 22 (both templates). If you wish to run the code to see the visualizations before you knit the full HTML or DOCX files, you will need to adjust the source code by using the full GitHub address (which is unique to your file directory system). 
 
 ### 3. `Adding missing grouping variables...object 'chart' not found`

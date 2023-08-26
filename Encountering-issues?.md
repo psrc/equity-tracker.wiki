@@ -17,12 +17,7 @@ Once you've added the full path to `equity-tracker-chart-functions.R` (likely in
 This is an error message that is not allowing you to run/knit the 'vis' script. It is likely because of the way in which the data frame is formatted. To resolve this issue you will have to return to the 'data-gen' script and check to see how you transformed your data before saving it as an .rda. You are likely encountering this issue because you needed to use `group_by()` and `summarise()` when transforming your data by aggregating categories (for example, grouping 'Cost Burdened 30-50%' and 'Cost Burdened 50%+' to 'Cost Burdened (More than or Equal to 30%)' and summarizing the measure. If this is the case, use `.groups = 'drop'` within the `summarise()` argument when generating your .rda. 
 
 _Example:_
-`new_data <- old_data %>%`
 
-    `group_by(simplified_cost_burden) %>%`
-
-    `summarise(total_perc=sum(percent),`
-
-              `.groups='drop')`
+> `new_data <- old_data %>% group_by(simplified_cost_burden) %>% summarise(total_perc=sum(percent), .groups='drop')`
 
 ### 4. 

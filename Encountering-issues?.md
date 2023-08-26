@@ -21,3 +21,6 @@ _Example:_
 > `new_data <- old_data %>% group_by(simplified_cost_burden) %>% summarise(total_perc=sum(percent), .groups='drop')`
 
 ### 4. 
+
+## organizing files step
+### 1. 

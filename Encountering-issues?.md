@@ -18,8 +18,11 @@ This is an error message that is not allowing you to run/knit the 'vis' script. 
 
 _Example:_
 `new_data <- old_data %>%`
+
     `group_by(simplified_cost_burden) %>%`
+
     `summarise(total_perc=sum(percent),`
+
               `.groups='drop')`
 
 ### 4. 

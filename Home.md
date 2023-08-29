@@ -2,7 +2,9 @@ Welcome to the equity-tracker wiki! This repository contains scripts that create
 
 ## [Equity Tracker Overview Process](https://github.com/psrc/equity-tracker/wiki/Equity-Tracker-Overview-Process)
 ### [1. Data Pipeline to Website](https://github.com/psrc/equity-tracker/wiki/Data-Pipeline-to-Website)
-### [2. Encountering issues?](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F)
-### [3. Updates and correspondence](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence)
+### [2. ]()
+### [3. Encountering issues?](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F)
+
+### [Updates and correspondence](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence)
 
 ## [[Accessibility and Distance Metrics set up]]

@@ -2,8 +2,9 @@ Welcome to the equity-tracker wiki! This repository contains scripts that create
 
 # [Equity Tracker Overview Process](https://github.com/psrc/equity-tracker/wiki/Equity-Tracker-Overview-Process)
 ## Data Pipeline to Website
-### [1. Data Generation and Visualization](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization)
-### [2. Review Process and Webpage Development](https://github.com/psrc/equity-tracker/wiki/Review-Process-and-Webpage-Development)
+### 1. [Data Generation and Visualization](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization)
+### 2. [Review Process and Webpage Development](https://github.com/psrc/equity-tracker/wiki/Review-Process-and-Webpage-Development)
+### 2.a) [Planning Review Process](https://github.com/psrc/equity-tracker/wiki/Planning-Review-Process)
 
 ## Help
 ### [Encountering issues?](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F)

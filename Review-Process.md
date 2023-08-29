@@ -1,4 +1,4 @@
-This is the next phase of work once all of the steps in the data generation and visualization instructions have been completed. The information in this page applies to both the analyst creating the material, the reviewer(s), and the webpage developer. 
+This is the next phase of work once all of the steps in the data generation and visualization instructions have been completed by the analyst. The information in this page applies to the analyst creating the material, the data reviewer(s), the planning reviewer(s), and the webpage developer. 
 
 ### 6. **Update the excel spreadsheet - analyst** (Teams)
 Once the various outputs and scripts have been saved/moved to the correct locations (see Step 5.5 in [Data Generation and Visualization](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization)), the analyst can update the last tab (_Production & Review_) in the spreadsheet on Teams (Equity Tracker > General > Files > Indicator Selection Process > IndicatorResearch_08222023). This documents that the materials are ready to be reviewed and edited. 

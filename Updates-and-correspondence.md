@@ -1,0 +1,26 @@
+We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
+
+## August 24, 2023
+After doing the first review round with Brian, I’m editing a few things in the templates that you should edit in your scripts.  If you need a reference, these changes will be in the template scripts on GitHub (both pums/ospi and tract versions):
+
+1. **Add source information under the map** – the basic structure of this is data source, year, data type [example: U.S. Census Bureau, American Community Survey (ACS) 2021 5-Year Public Use Microdata Sample (PUMS)] – you are combining the data (from ACS or wherever) with the shapefile so there will be two sources to list:
+ 
+      a. vis-pums-template (line 248) – _EXAMPLE: Sources: U.S. Census Bureau, American Community Survey (ACS) 2021 5-Year Estimates; U.S. Census Bureau, Geography Division 2020 TIGER/Line Shapefiles_
+
+      b. vis-tract-template (line 254) – _EXAMPLE: Sources: U.S. Environmental Protection Agency (EPA) 2021 Toxic Release Inventory (TRI) Program; U.S. Census Bureau, Geography Division 2020 TIGER/Line Shapefiles_
+2. **Adjust the ‘People with Limited English Proficiency to ‘Household with Limited English Proficiency’**
+
+      a. data-gen-pums-template (line 252 and 273) – “People with Limited English Proficiency” should be changed to “Households with Limited English Proficiency”
+
+      b. data-gen-tract-template (line 934 and 945) – “People with Limited English Proficiency” should be changed to “Households with Limited English Proficiency”
+3. **A note on numbers/rounding**: 
+
+      a. if you’re using % - round to the nearest ‘whole’ percent (30% instead of 30.4%) - no decimals (this has been changed in the vis-template)
+
+      b. if you’re using $ - round to the nearest hundred ($106,700 instead of $106,748)
+
+
+Other notes:
+
+* The weird line issue I was encountering has mostly been resolved, but needs to be fixed in the code – this is more relevant for the pums data because of the missing pums disability data in 2011 – I am working with Michael to create a solution, so you may get another update email for the data-gen-pums script  
+* I’ve added some notes about incorporating edits from the review into the vis script ([GitHub wiki](https://github.com/psrc/equity-tracker/wiki/Data-Pipeline-to-Website)), if it’s needed (if the visuals need to be changed). This is probably not as relevant yet as your outputs haven’t been reviewed, but will be useful in the future once the review process picks up.

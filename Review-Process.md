@@ -2,10 +2,8 @@ This is the next phase of work once all of the steps in the [Data Generation and
 
 ***
 
-### 6. **Update the excel spreadsheet - analyst** (Teams)
-Once the various outputs and scripts have been saved/moved to the correct locations (see Step 5.5 in [Data Generation and Visualization](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization)), the analyst can update the last tab (_Production & Review_) in the the [spreadsheet on Teams](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/IndicatorResearch_08222023.xlsx?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=XFi1iE) (Teams: Equity Tracker > General > Files > Indicator Selection Process > IndicatorResearch_08222023). This documents that the materials are ready to be reviewed and edited. 
-
-The analysit should also let people know that their indicator is ready for review in the Equity Tracker teams group. 
+### 6. **Prep for review - analyst** (Teams)
+Once the various outputs and scripts have been saved/moved to the correct locations (see Step 5.5 in [Data Generation and Visualization](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization)) and the last tab (_Production & Review_) in the the [spreadsheet on Teams](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/IndicatorResearch_08222023.xlsx?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=XFi1iE) (Teams: Equity Tracker > General > Files > Indicator Selection Process > IndicatorResearch_08222023) has been updated, the analysit can let people know that their indicator is ready for review in the Equity Tracker teams group. 
 
 ### 7. **Data Review - data reviewer(s)** (Word and HTML)
 The first round of review will be conducted by someone familiar with data on the Equity Tracker project team. The goal of this first round of review is to read through the drafted 'data call outs' and 'insights & analysis' sections to make sure the information is reasonable and clear enough (are the values rounded correctly? do the call outs and insights reflect what is shown in the visuals? etc.)

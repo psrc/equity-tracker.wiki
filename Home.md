@@ -1,4 +1,4 @@
-Welcome to the equity-tracker wiki! This repository contains scripts that create and manage data used in PSRC's Equity Tracker. This wiki covers the scripts below. Use the following setup instructions for all of the scripts below, and see each for details on running the scripts. 
+Welcome to the equity-tracker wiki! This repository contains scripts that create, manage, and visualize data used in PSRC's Equity Tracker. This wiki includes some background information about the project/process as well as notes about the scripts. Use the following setup instructions and see each for details on running the scripts. 
 
 # [Equity Tracker Overview Process](https://github.com/psrc/equity-tracker/wiki/Equity-Tracker-Overview-Process)
 ## Data Pipeline to Website

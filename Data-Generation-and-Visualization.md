@@ -106,4 +106,4 @@ _Y:\Equity Indicators\X-theme\X##-indicator-name_
 
 Once the outputs are generated and saved to the right locations, please update the last tab (Production & Review) in the [spreadsheet on Teams](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/IndicatorResearch_08222023.xlsx?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=XFi1iE) (Teams: Equity Tracker > General > Files > Indicator Selection Process > IndicatorResearch_08222023) by adding an 'X' in the appropriate columns (B-H).
 
-You are ready to move onto the review phase as described in the [Review Process](https://github.com/psrc/equity-tracker/wiki/Review-Process) instructions. 
+You are ready to move onto the review phase as described in the [Review Process and Webpage Development](https://github.com/psrc/equity-tracker/wiki/Review-Process-and-Webpage-Development) instructions. 

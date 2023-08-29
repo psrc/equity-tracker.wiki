@@ -101,3 +101,9 @@ _Y:\Equity Indicators\X-theme\X##-indicator-name_
     * files folder
 * vis.docx
 * vis.html
+
+***
+
+Once the outputs are generated and saved to the right locations, please update the last tab (Production & Review) in the spreadsheet on Teams (Equity Tracker > General > Files > Indicator Selection Process > IndicatorResearch_08222023) by adding an 'X' in the appropriate columns (B-H).
+
+You are ready to move onto the review phase as described in the [Review Process](https://github.com/psrc/equity-tracker/wiki/Review-Process) instructions. 

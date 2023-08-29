@@ -12,3 +12,4 @@ Welcome to the equity-tracker wiki! This repository contains scripts that create
 ***
 # Data Background
 ## [[Accessibility and Distance Metrics set up]]
+## [[Households Near HCT]](https://github.com/psrc/equity-tracker/wiki/Households-Near-HCT)

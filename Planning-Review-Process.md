@@ -18,13 +18,15 @@ This should provide some context and background so that you know where your revi
 ## Locations of review materials
 You will be working across 3 locations:
 ### 1. PSRC draft webpage
-You will be viewing the draft webpage as a reviewer. Because the webpages have not been published yet, you will require the correct reviewer login information. This will be sent to you in an email.
+You will be viewing the draft webpage as a reviewer. Because the webpages have not been published yet, you will require the correct reviewer login information. This will be sent to you in an email, along with some supplemental links.
 
 ### 2. Y drive:
-We are using the Y drive (Y:\Equity Indicators\tracker-webpage-content) as a way to organize our materials. We are organizing this main folder into thematic subfolders. They are ordered by letters to reflect the same sequence as in [VISION 2050](https://www.psrc.org/media/1723). Within each thematic folder, there is a subfolder for each indicator, with the following format: X##-indicator-name. The first part of the folder name will include the corresponding letter, then the numbering system will start at 01, and the indicators will be loosely ordered based on their relevance.
+We are using the Y drive (Y:\Equity Indicators\tracker-webpage-content) as a way to organize our project materials. We are organizing this main folder into thematic subfolders. They are ordered by letters to reflect the same sequence as in [VISION 2050](https://www.psrc.org/media/1723), with the following format: X-theme. Within each thematic folder, there is a subfolder for each indicator, with the following format: X##-indicator-name (the first part of the folder name includes the corresponding thematic letter, then the numbering system starts at 01, and the indicators are loosely ordered based on their relevance.
 
-The form you will use to review the webpage content will be within the indicator folder. It will include the alphanumeric code corresponding to the theme/indicator and it has the following format: X##-webpage-review-edits.docx
+**The form you will use to review the webpage content will be within the indicator folder.** It will include the alphanumeric code corresponding to the theme/indicator and it has the following format: X##-webpage-review.docx.
 
 ### 3. Teams: 
 
+
+## Review Process
 

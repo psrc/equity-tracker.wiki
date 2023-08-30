@@ -5,28 +5,34 @@ Instructions for this process will be detailed below. If you have any questions,
 ***
 
 ## General overview of the equity tracker process
-This should provide some context and background so that you know where your review fits into the broader process.
+This should provide some context and background so that you know where your review fits into the broader process. Your work will begin at step 4. 
 
-1. Data analyst will 
-2.
-3.
-4.
-5.
-6.
-7. 
+1. **Data visualization and drafting of insights:** Data analyst will obtain the data set related to their indicator. They will run some quality checks, descriptive statistics, and transform the data as needed. Once the data is in the correct form, they will generate 3 visuals (regional map, column chart, and line chart) and draft key take aways
+2. **Data review:** Another member in the Equity Tracker project team (in data) will review the analyst's data analysis/interpretations and edit/add comments as needed. This step may require some discussion between the data reviewer and the analyst. 
+3. **Drafting webpage:** Webpage developer will take the finalized draft (after all comments and edits have been resolved between data reviewer and analyst) and migrate the material to a draft webpage
+4. **Planning reivew**: A member of the planning team that most relates to the theme/indicator will review the draft webpage. They will record any comments or edits in the designated form. This step may require some discussion between the planning reviewer and the analyst and/or webpage developer.
+5. **Update draft webpage:** Webpage developer will take any edits/comments made by the planning reviewer and integrate them into the draft webpage
 
 ## Locations of review materials
 You will be working across 3 locations:
 ### 1. PSRC draft webpage
-You will be viewing the draft webpage as a reviewer. Because the webpages have not been published yet, you will require the correct reviewer login information. This will be sent to you in an email, along with some supplemental links.
+You will be viewing the draft webpage as a reviewer. Because the webpages have not been published yet, you will require the reviewer username/password. The login information will be sent to you in an email, along with some supplemental links.
 
 ### 2. Y drive:
-We are using the Y drive (Y:\Equity Indicators\tracker-webpage-content) as a way to organize our project materials. We are organizing this main folder into thematic subfolders. They are ordered by letters to reflect the same sequence as in [VISION 2050](https://www.psrc.org/media/1723), with the following format: X-theme. Within each thematic folder, there is a subfolder for each indicator, with the following format: X##-indicator-name (the first part of the folder name includes the corresponding thematic letter, then the numbering system starts at 01, and the indicators are loosely ordered based on their relevance.
+We are using the Y drive (Y:\Equity Indicators\tracker-webpage-content) as a way to organize our project materials. We are organizing this main folder into thematic subfolders. They are ordered by letters to reflect the same sequence as in [VISION 2050](https://www.psrc.org/media/1723), with the following format: X-theme. Within each thematic folder, there is a subfolder for each indicator, with the following format: X##-indicator-name (the first part of the folder name includes the corresponding thematic letter, then the numbering system starts at 01, and the indicators are loosely ordered based on their relevance).
 
 **The form you will use to review the webpage content will be within the indicator folder.** It will include the alphanumeric code corresponding to the theme/indicator and it has the following format: X##-webpage-review.docx.
 
 ### 3. Teams: 
+We are keeping track of the indicators and our progress in a [spreadsheet on Teams](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/IndicatorResearch_08222023.xlsx?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=XFi1iE) (Teams: Equity Tracker > General > Files > Indicator Selection Process > IndicatorResearch_08222023).
 
+Once you have completed your review, please update the last tab (Production & Review) by finding the reviewed indicator and adding an 'X' in the appropriate columns (O-P).
 
-## Review Process
+## More Detailed Review Process
+
+1. 
+2.
+3.
+4.
+5.
 

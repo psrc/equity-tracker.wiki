@@ -3,6 +3,7 @@
 There is a lot of information in the GitHub Wiki to get you started. Please reach out to Brian, Mary, or the Equity Tracker project team if you have any questions or are confused about how to proceed.
 
 ## Broad order of operations for process:
+1. 
 
 ## Broad order of operations for analyst:
 

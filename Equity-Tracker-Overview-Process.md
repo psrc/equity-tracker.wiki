@@ -2,7 +2,9 @@
 
 There is a lot of information in the GitHub Wiki to get you started. Please reach out to Brian, Mary, or the Equity Tracker project team if you have any questions or are confused about how to proceed.
 
-## Broad order of operations:
+## Broad order of operations for process:
+
+## Broad order of operations for analyst:
 
 1. Speak with Brian to discuss the theme/indicator that you will be working on   
 2. Review the [Data Generation and Visualization](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization) instructions on the GitHub Wiki to become familiar with the process

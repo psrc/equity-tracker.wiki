@@ -26,13 +26,11 @@ We are using the Y drive (Y:\Equity Indicators\tracker-webpage-content) as a way
 ### 3. Teams: 
 We are keeping track of the indicators and our progress in a [spreadsheet on Teams](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/IndicatorResearch_08222023.xlsx?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=XFi1iE) (Teams: Equity Tracker > General > Files > Indicator Selection Process > IndicatorResearch_08222023).
 
-Once you have completed your review, please update the last tab (Production & Review) by finding the reviewed indicator and adding an 'X' in the appropriate columns (O-P).
-
 ## More Detailed Review Process
 
-1. 
-2.
-3.
-4.
-5.
-
+1. Access PSRC draft indicator webpage using the login information provided in an email
+2. Open X##-webpage-review.docx from Y drive indicator folder (address listed above in [Y drive section above](https://github.com/psrc/equity-tracker/wiki/Planning-Review-Process#2-y-drive))
+3. Fill out your name, date, and any comments or suggestions you may have about the webpage content - if anything is confusing please note that in the form
+4. Once you have completed your review, please update the last tab (Production & Review) by finding the reviewed indicator and adding an 'X' in the appropriate columns (O-P) of the [spreadsheet on Teams](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/IndicatorResearch_08222023.xlsx?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=XFi1iE)
+5. Let the analyst/webpage developer know that you have completed your review
+6. Although you have completed your reivew, stay tuned! The analyst and/or webpage developer may need to ask you to clarify one of your commments or may want to work with you to workshop phrasing or a concept

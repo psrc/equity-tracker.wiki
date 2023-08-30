@@ -94,7 +94,8 @@ _GitHub\equity-tracker\data-visualization\tracker-webpage-content\X-theme\X##-in
 * files folder
 
 _Y:\Equity Indicators\X-theme\X##-indicator-name_
-* raw-data (depending on indicator/data source) 
+* raw-data folder (depending on indicator/data source) 
+    * .csv(s)
 * rda-data folder
     * data.rda
     * map-data.rda

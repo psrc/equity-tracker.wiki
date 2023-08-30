@@ -21,7 +21,7 @@ You will be viewing the draft webpage as a reviewer. Because the webpages have n
 ### 2. Y drive:
 We are using the Y drive (Y:\Equity Indicators\tracker-webpage-content) as a way to organize our project materials. We are organizing this main folder into thematic subfolders. They are ordered by letters to reflect the same sequence as in [VISION 2050](https://www.psrc.org/media/1723), with the following format: X-theme. Within each thematic folder, there is a subfolder for each indicator, with the following format: X##-indicator-name (the first part of the folder name includes the corresponding thematic letter, then the numbering system starts at 01, and the indicators are loosely ordered based on their relevance).
 
-**The form you will use to review the webpage content will be within the indicator folder.** It will include the alphanumeric code corresponding to the theme/indicator and it has the following format: X##-webpage-review.docx.
+**The form you will use to review the webpage content will be within the indicator folder.** It will include the alpha-numeric code corresponding to the theme/indicator and it has the following format: X##-webpage-review.docx (for example, Y:\Equity Indicators\tracker-webpage-content\f-economy\f01-median-income\f01-webpage-review.docx).
 
 ### 3. Teams: 
 We are keeping track of the indicators and our progress in a [spreadsheet on Teams](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/IndicatorResearch_08222023.xlsx?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=XFi1iE) (Teams: Equity Tracker > General > Files > Indicator Selection Process > IndicatorResearch_08222023).

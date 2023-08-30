@@ -105,6 +105,7 @@ _Y:\Equity Indicators\X-theme\X##-indicator-name_
     * files folder
 * vis.docx
 * vis.html
+* webpage-review.docx
 
 ***
 

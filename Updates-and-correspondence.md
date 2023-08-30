@@ -1,5 +1,11 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
+## August 30, 2023
+An addition to the [Data Generation and Visualization](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization) page - in [Section 1](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization#1-set-up-the-network-folders-and-subfolders-file-explorer) (Set up the network folders and subfolders (file explorer)):
+
+"In addition to creating the subfolders, you will also need to include the form that the planning reviewer will use to review the draft webpage (much later in the process). The easiest way to do this is to copy the X##-webpage-review.docx file in the 'Y:\Equity Indicators\tracker-webpage-content' folder and paste it into your indicator folder. Rename the file to reflect the correct alpha-numeric code for your theme and indicator. In the document, you can fill in the theme, indicator, and analyst information at the top of the form."
+
+
 ## August 24, 2023
 After doing the first review round with Brian, I’m editing a few things in the templates that you should edit in your scripts.  If you need a reference, these changes will be in the template scripts on GitHub (both pums/ospi and tract versions):
 

@@ -86,7 +86,7 @@ Unfortunately, without access to the website development folder (oustide the age
 ***
 
 ### 5.5. _**OPTIONAL: Check folders/files** (file explorer)_
-If you would like to make sure that the files are saved/stored in the correct places, you can run one more check of the two primary file locations:
+If you would like to make sure that the files are saved/stored in the correct places, you can run one more check of the two primary file locations. Names are generalized for simplicity but should have the correct alpha-numeric theme/indicator information in the titles:
 
 _GitHub\equity-tracker\data-visualization\tracker-webpage-content\X-theme\X##-indicator-name_
 * data-gen.Rmd

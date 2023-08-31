@@ -23,5 +23,10 @@ _Example:_
 ### 4. Unable to run two code chunks at the end of script
 If you need to [update and recreate the visuals after making edits](https://github.com/psrc/equity-tracker/wiki/Review-Process-and-Webpage-Development#if-there-are-edits-to-the-text), you will need to re-knit the revised 'vis' script (to HTML). After you knit it and the .html outputs are in the correct folder in the Y drive, you will need to run the two chunks at the end of the 'vis' script. You may encounter an error because the directories may not be saved in the environment. This will require you to run the part of the code where you set the directory variables (`base_dir`, `theme_dir`, `ind_dir`) - lines 171-73 in the vis template scripts. Once you run these lines, you can proceed with running the chunks under the 'Transfer files' heading. 
 
+If you are re-knitting/re-running multiple scripts to update visuals you will need to reset the directory variables (`base_dir`, `theme_dir`, `ind_dir`) each time so that you aren't saving outputs to the wrong thematic/indicator folders. This process would be: 
+
+1. knit script #1, run directory variable chunk in script #1, run two code chunks at the bottom of the script #1
+2. knit script #2, run directory variable chunk in script #2, run two code chunks at the bottom of the script #2
+
 ## organizing files step
 ### 1. 

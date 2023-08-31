@@ -28,6 +28,8 @@ Based on the reviewer's comments, the analyst may need to edit their visuals (ma
 
 Once they have knitted to HTML, they will run the two code chunks below to move the files from GitHub > Y drive and then copy the visuals from Y drive > the website development folder (like in step 5 of the [Data Generation and Visualization](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization) instructions). If this step isn't completed, the updated visuals will not be embedded into the webpage.
 
+*You may run into an [error](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F#4-updating-visuals) when trying to run the two 'Transfer files' code chunks. This is likely because the directory variables weren't set if you only knitted the code to recreate the visuals. To fix this, you need to run the chunk of code where you set the `base_dir`, `theme_dir`, `ind_dir` variables earlier on in the script. Once these are stored, you can run the two chunks.* 
+
 #### If there are edits to the text
 If the reviewer comments are text-based edits, the analyst does not need to re-knit their vis script because the webpage developer will use the tracked changes in the word document to populate the webpage. They will need to make sure the .docx reflects the final version of the values/phrasing so that it is clear and the webpage developer can easily interpret what to include on the indicator webpages. 
 

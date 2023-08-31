@@ -20,7 +20,7 @@ _Example:_
 
 > `new_data <- old_data %>% group_by(simplified_cost_burden) %>% summarise(total_perc=sum(percent), .groups='drop')`
 
-### 4. Updating visuals
+### 4. Unable to run two code chunks at the end of script
 If you need to [update and recreate the visuals after making edits](https://github.com/psrc/equity-tracker/wiki/Review-Process-and-Webpage-Development#if-there-are-edits-to-the-text), you will need to re-knit the revised 'vis' script (to HTML). After you knit it and the .html outputs are in the correct folder in the Y drive, you will need to run the two chunks at the end of the 'vis' script. You may encounter an error because the directories may not be saved in the environment. This will require you to run the part of the code where you set the directory variables (`base_dir`, `theme_dir`, `ind_dir`) - lines 171-73 in the vis template scripts. Once you run these lines, you can proceed with running the chunks under the 'Transfer files' heading. 
 
 ## organizing files step

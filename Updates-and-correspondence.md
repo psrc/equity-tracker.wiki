@@ -1,5 +1,8 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
+## August 31, 2023
+There have been updates to the visualization functions (fixing the positions of elements in the charts, or z-index). As a result, any .html outputs that have been created before today will need to be re-created. This will require re-knitting the vis script (to HTML) and then re-running the chunks at the bottom of ths script that transfers the locations of the files. This change is explained in more detail [here](https://github.com/psrc/equity-tracker/wiki/Review-Process-and-Webpage-Development#if-there-are-edits-to-the-visuals) in the Review Process and Webpage Development instructions. If you are encountering issues, review [this](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F#4-unable-to-run-two-code-chunks-at-the-end-of-script).
+
 ## August 30, 2023
 An addition to the [Data Generation and Visualization](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization) page, [1. Set up the network folders and subfolders (file explorer)](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization#1-set-up-the-network-folders-and-subfolders-file-explorer):
 

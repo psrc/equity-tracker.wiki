@@ -10,7 +10,7 @@ _For these next steps you should have permission to write to 'Y:\Equity Indicato
 Within each thematic folder, you will have:
 
 1. subfolders for each indicator 
-2. one thematic webpage review document
+2. one thematic webpage review document (already created)
 
 #### 1. subfolder for each indicator
 You will need to create a subfolder for your particular indicator, with the following format: X##-indicator-name. The first part of the folder will include the corresponding letter, then the numbering system will start at 01, and the indicator should be spelled out for clarity with hyphens if it is multiple words (for example, f01-median-income). The indicators will be loosely ordered based on their relevance. Within each of the indicator folders you will need to create 2 or 3 subfolders, depending on the indicator/data source:
@@ -22,8 +22,6 @@ In addition to creating the subfolders, you will also need to include the form t
 
 #### 2. one thematic webpage review document
 This review document will be used later on in the planning review process for receiving feedback on the general thematic landing page. It will be named using a similar code as mentioned above, however, because it is at the thematic level, it only requires the letter and not the number (example: Y:\Equity Indicators\tracker-webpage-content\f-economy\f-thematic-webpage-review.docx).
-
-To create this document, copy the **X-thematic-webpage-review.docx** file in the 'Y:\Equity Indicators\tracker-webpage-content' folder and paste it into your indicator folder. Rename the file to reflect the correct letter code for the theme. In the document, you can fill in the theme and analyst information at the top of the form. 
 
 
 ### 2. **Clone GitHub repository** (GitHub and file explorer)

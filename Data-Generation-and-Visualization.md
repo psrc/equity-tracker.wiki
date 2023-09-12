@@ -7,12 +7,23 @@ We are organizing the 'Y:\Equity Indicators\tracker-webpage-content' folder into
 
 _For these next steps you should have permission to write to 'Y:\Equity Indicators' - if you don't have permission, you will be unable to create the necessary subfolders, will receive an error message, and will need to contact Piset._
 
-Within each thematic folder, you will need to create a subfolder for your particular indicator, with the following format: X##-indicator-name. The first part of the folder will include the corresponding letter, then the numbering system will start at 01, and the indicator should be spelled out for clarity with hyphens if it is multiple words (for example, f01-median-income). The indicators will be loosely ordered based on their relevance. Within each of the indicator folders you will need to create 2 or 3 subfolders, depending on the indicator/data source:
+Within each thematic folder, you will have:
+
+1. subfolders for each indicator 
+2. one thematic webpage review document
+
+#### 1. subfolder for each indicator
+You will need to create a subfolder for your particular indicator, with the following format: X##-indicator-name. The first part of the folder will include the corresponding letter, then the numbering system will start at 01, and the indicator should be spelled out for clarity with hyphens if it is multiple words (for example, f01-median-income). The indicators will be loosely ordered based on their relevance. Within each of the indicator folders you will need to create 2 or 3 subfolders, depending on the indicator/data source:
 1. **rda-data**: This subfolder is an intermediate location for the R data files, which will be generated from the 'data-gen' script and loaded/used in the 'vis' script. There will be two .rda files after running the 'data-gen' script - one for creating the map and the other for creating the facet column and facet line charts. 
 2. **web-page-html-outputs**: This subfolder is where the HTML versions of the map and 2 charts will be saved. It is necessary to have a separate folder for these outputs so that they can be copied to the website development folder (outside the agency's firewall) after internal review, from which they will directly feed the webpage visuals. 
 3. **raw-data** [OPTIONAL]: This subfolder is necessary for _tract-level or external data sets_ that are not available through the agency's Elmer database or accessible through an API. It provides a space to download/save data that may be unique to this project or from a source that requires downloading in the form of CSVs or spreadsheets. This raw data will be loaded into the 'data-gen' script and explored/cleaned as needed.
 
-In addition to creating the subfolders, you will also need to include the form that the planning reviewer will use to review the draft webpage (much later in the process). The easiest way to do this is to copy the **X##-webpage-review.docx** file in the 'Y:\Equity Indicators\tracker-webpage-content' folder and paste it into your indicator folder. Rename the file to reflect the correct alpha-numeric code for your theme and indicator. In the document, you can fill in the theme, indicator, and analyst information at the top of the form.
+In addition to creating the subfolders, you will also need to include the form that the planning reviewer will use to review the draft indicator webpage (much later in the process). The easiest way to do this is to copy the **X##-webpage-review.docx** file in the 'Y:\Equity Indicators\tracker-webpage-content' folder and paste it into your indicator folder. Rename the file to reflect the correct alpha-numeric code for your theme and indicator. In the document, you can fill in the theme, indicator, and analyst information at the top of the form.
+
+#### 2. one thematic webpage review document
+This review document will be used later on in the planning review process for receiving feedback on the general thematic landing page. It will be named using a similar code as mentioned above, however, because it is at the thematic level, it only requires the letter and not the number (example: Y:\Equity Indicators\tracker-webpage-content\f-economy\f-thematic-webpage-review.docx).
+
+To create this document, copy the **X-thematic-webpage-review.docx** file in the 'Y:\Equity Indicators\tracker-webpage-content' folder and paste it into your indicator folder. Rename the file to reflect the correct letter code for the theme. In the document, you can fill in the theme and analyst information at the top of the form. 
 
 
 ### 2. **Clone GitHub repository** (GitHub and file explorer)

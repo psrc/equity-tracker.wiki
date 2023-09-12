@@ -20,8 +20,10 @@ You will need to create a subfolder for your particular indicator, with the foll
 
 In addition to creating the subfolders, you will also need to include the form that the planning reviewer will use to review the draft indicator webpage (much later in the process). The easiest way to do this is to copy the **X##-webpage-review.docx** file in the 'Y:\Equity Indicators\tracker-webpage-content' folder and paste it into your indicator folder. Rename the file to reflect the correct alpha-numeric code for your theme and indicator. In the document, you can fill in the theme, indicator, and analyst information at the top of the form.
 
-#### 2. one thematic webpage review document
+#### 2. one thematic webpage review document (already created)
 This review document will be used later on in the planning review process for receiving feedback on the general thematic landing page. It will be named using a similar code as mentioned above, however, because it is at the thematic level, it only requires the letter and not the number (example: Y:\Equity Indicators\tracker-webpage-content\f-economy\f-thematic-webpage-review.docx).
+
+_This document has already been created for each thematic folder so you do not need to do anything._
 
 
 ### 2. **Clone GitHub repository** (GitHub and file explorer)

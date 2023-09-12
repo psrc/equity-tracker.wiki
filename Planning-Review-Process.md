@@ -34,7 +34,7 @@ We are keeping track of the indicators and our progress in a [spreadsheet on Tea
 2. Open X##-webpage-review.docx from Y drive indicator folder (address listed above in [Y drive section above](https://github.com/psrc/equity-tracker/wiki/Planning-Review-Process#2-y-drive))
 3. Fill out your name, date, and any comments or suggestions you may have about the webpage content - if anything is confusing please note that in the form
 4. Open X-thematic-webpage-review.docx (address listed above in [Y drive section above](https://github.com/psrc/equity-tracker/wiki/Planning-Review-Process#2-y-drive))
-5. Navigate through the 'Select a Related Indicator' drop-down menu to the 'Theme Summary' page
+5. On the indicator webpage, navigate through the 'Select a Related Indicator' drop-down menu to the 'Theme Summary' page
 6. Review the information included on this thematic summary webpage (placeholder text is from the economic theme), so you will need to generate your own content for each section, following a similar style/format/number of characters. If you have any questions, please contact Mary or Brian. 
 7. Fill out your name, date, and revisions to the webpage content in each section. If anything is condusing please note that in the form.
 

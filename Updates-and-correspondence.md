@@ -6,7 +6,7 @@ There is an additional general review form for the thematic landing page on the 
 With the addition of this review file, there have been revisions to the:
 
 1. [Planning Review section](https://github.com/psrc/equity-tracker/wiki/Review-Process-and-Webpage-Development#10-planning-review---planning-reviewers-indicator-webpages-and-word), as part of the Review Process and Webpage Development page
-2. [Y drive](https://github.com/psrc/equity-tracker/wiki/Planning-Review-Process#2-y-drive) and [More Detailed Review (Process]https://github.com/psrc/equity-tracker/wiki/Planning-Review-Process#more-detailed-review-process) sections, as part of the Planning Review Process page
+2. [Y drive](https://github.com/psrc/equity-tracker/wiki/Planning-Review-Process#2-y-drive) and [More Detailed Review Process](https://github.com/psrc/equity-tracker/wiki/Planning-Review-Process#more-detailed-review-process) sections, as part of the Planning Review Process page
 
 ## August 31, 2023
 There have been updates to the visualization functions (fixing the positions of elements in the charts, or z-index). As a result, any .html outputs that have been created before today will need to be re-created. This will require re-knitting the vis script (to HTML) and then re-running the chunks at the bottom of ths script that transfers the locations of the files. This change is explained in more detail [here](https://github.com/psrc/equity-tracker/wiki/Review-Process-and-Webpage-Development#if-there-are-edits-to-the-visuals) in the Review Process and Webpage Development instructions. If you are encountering issues, review [this](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F#4-unable-to-run-two-code-chunks-at-the-end-of-script).

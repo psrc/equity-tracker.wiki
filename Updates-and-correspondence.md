@@ -1,5 +1,10 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
+## September 13, 2023
+We are adding a section to the vis script so that the analyst can provide a general explanation about the definition of their indicator and its significance to this project. After data review, this text will be added to the top of the indicator webpage so that users are familiar with the measurement and its connection to equity. 
+
+The addition is at lines #59-60 of the vis template script, for both PUMS and tract-level data. 
+
 ## September 12, 2023
 There is an additional general review form for the thematic landing page on the website. The additional information is [here](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization#2-one-thematic-webpage-review-document-already-created). You do not need to do anything, as this has been created and saved in each thematic subfolder. 
 

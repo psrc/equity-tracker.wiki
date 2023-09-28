@@ -1,7 +1,7 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
 ## September 22, 2023
-Because the two charts - the facet bar with most recent data (`equity_tracker_column_facet()`) and the facet trend line (`equity_tracker_line_facet()`) - use opposite color ramps, we have adjusted these chart functions to include new arguments. The code has been adjusted with default settings so if the additional arguments are not included, the quintile column bars will have all colors in increasing darkness from left to right.
+Because the two charts - the facet bar with most recent data (`equity_tracker_column_facet()`) and the facet trend line (`equity_tracker_line_facet()`) - use opposite color ramps depending on the data type (PUMS/person-based or tract/place-based), we have adjusted these chart functions to include new arguments. The code has been adjusted with default settings so if the additional arguments are not included, the quintile column bars will have all colors in increasing darkness from left to right.
 
 This means that the code for the PUMS/person-based data will require some adjustements to the chart functions. Two additional arguments: `num_colors=2` and `color_rev=TRUE` ensure that the focus equity group is the darker color and that the two columns will have colors that are distinct enough. 
 

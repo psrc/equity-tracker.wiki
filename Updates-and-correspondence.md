@@ -1,5 +1,10 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
+## September 29, 2023
+Chris updated the PUMS view in Elmer by adding NULL rows for every `data_year`, `county`, `indicator_type`, `focus_type`, and `focus_attribute` that didn't previously have data associated with it. One widespread example of this is for every `county` and `indicator_type` where the `data_year == 2011`, `focus_type == Disability_cat`, and `focus_attribute == With disability` or `focus_attribute == Without disability`. Tjhe cause of this is because PUMS didn't collect data on disability in 2011. To ensure that the x-axis for the charts are consistent across `focus_type`, we added NULL rows.
+
+This means that some of the data-gen script needs to be revised. The data-gen-pums-template.Rmd has the updated changes - commented out lines 99 and 103, so that the full data set is available. Additional changes occur 
+
 ## September 22, 2023
 Because the two charts - the facet bar with most recent data (`equity_tracker_column_facet()`) and the facet trend line (`equity_tracker_line_facet()`) - use opposite color ramps depending on the data type (PUMS/person-based or tract/place-based), we have adjusted these chart functions to include new arguments. The code has been adjusted with default settings so if the additional arguments are not included, the quintile column bars will have all colors in increasing darkness from left to right.
 

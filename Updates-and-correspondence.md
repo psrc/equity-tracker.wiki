@@ -5,9 +5,7 @@ Suzanne has added a functionality to `get_acs_recs()` that provides the coeffici
 
 In addition to adding data reliability to the map for PUMS/person-based indicators, we are also adding the regional and county based values for easy comparison. The region and county additions impact both the data-gen-pums and the data-gen-tract scripts as well as the vis-pums and vis-tract scripts.
 
-These edits will result in 
-
-As a result, there are changes in the 
+These edits change portions of the map code and the resulting labels will have slightly different labels because of data availability. 
 
 ## September 29, 2023
 Chris updated the PUMS view in Elmer by adding NULL rows for every `data_year`, `county`, `indicator_type`, `focus_type`, and `focus_attribute` that didn't previously have data associated with it. One widespread example of this is for every `county` and `indicator_type` where the `data_year == 2011`, `focus_type == Disability_cat`, and `focus_attribute == With disability` or `focus_attribute == Without disability`. The reason for this is because PUMS didn't collect data on disability in 2011. To ensure that the x-axis for the charts are consistent across `focus_type` for the facet line charts (same years), we added NULL rows.

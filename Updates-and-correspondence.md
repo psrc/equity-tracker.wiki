@@ -5,7 +5,7 @@ Chris updated the PUMS view in Elmer by adding NULL rows for every `data_year`, 
 
 This means that some of the data-gen script needs to be revised. The data-gen-pums-template.Rmd has the updated changes - **commented out lines 99 and 103**, so that the full data set is available. Additional changes occur when exploring the data for NULLs - around line 150, where analysts start to explore where NULLs occur in the data set. 
 
-`If you have already run the analysis and generated visuals, there is no need to revise after line 150 because you have already completed the data exploration part of the script. The revisions around line 150 are for analysts who are beginning the process after this update.`
+_If you have already run the analysis and generated visuals, there is no need to revise after line 150 because you have already completed the data exploration part of the script. The revisions around line 150 are for analysts who are beginning the process after this update._
 
 ## September 22, 2023
 Because the two charts - the facet bar with most recent data (`equity_tracker_column_facet()`) and the facet trend line (`equity_tracker_line_facet()`) - use opposite color ramps depending on the data type (PUMS/person-based or tract/place-based), we have adjusted these chart functions to include new arguments. The code has been adjusted with default settings so if the additional arguments are not included, the quintile column bars will have all colors in increasing darkness from left to right.

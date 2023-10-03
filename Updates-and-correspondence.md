@@ -9,7 +9,8 @@ These edits change portions of the map code and the resulting labels will have s
 
 1. Re-install tidycensus (`install.packages("tidycensus")`) and pscrcensus (`devtools::install_github('psrc/psrccensus')`)
 
-data-gen template (pums/tract)
+**data-gen template (pums/tract)**
+
 2. Add the reliability field to the `dplyr::select` code around lines 480/ when filtering for fields of interest
 3. After merging census tract-based data to spatial file, add code that calculates region and county average values around lines 496/ - this could be as simple as group_by/summarise or it may require pulling data from other sources depending on the indicator
 4.

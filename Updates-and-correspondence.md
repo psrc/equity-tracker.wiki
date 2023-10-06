@@ -3,7 +3,7 @@ We are keeping a log of the updates and changes that have been made to process/i
 ## October 6, 2023
 A slight adjustment to the update from [September 22, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#september-22-2023). In order to generate the visuals for the website, it requires the script to be `knit` because of the lines of code around 400 and 570 in vis-pums-template.Rmd. 
 
-For the website visuals to reflect the reverse color ramp, `num_colors = 2` and `color_rev = TRUE` were added to lines 378 and 379 in the vis-pums-template.Rmd to set the variables for the visualization functions. Around lines 395/396, 418/419, 564/565, 592/593, add `num_colors = num_colors` and `color_rev = color_rev` which reference the variables. 
+For the website visuals to reflect the reverse color ramp, `num_colors = 2` and `color_rev = TRUE` were added to lines 378 and 379 in the vis-pums-template.Rmd to set the variables for the visualization functions. Around lines 395/396, 418/419, 564/565, 592/593, add `num_colors = num_colors` and `color_rev = color_rev` which reference the variables and ensure that the colors are correct in the html output (for review) and in the visuals for the webpages. 
  
 ## October 2, 2023
 Suzanne has added a functionality to `get_acs_recs()` that provides the coefficient of variation and the corresponding data reliability, based on [PSRC's internal guidance](http://aws-linux/mediawiki/index.php/Understanding_Error_and_Determining_Statistical_Significance). This is helpful because it provides a more easily accessible way to add this information to the map labels for PUMS/person-based indicators, without each analyst having to calculate it themselves.

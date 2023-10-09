@@ -1,5 +1,12 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
+## October 9, 2023
+The legend of the map has been updated to include zero and display more contrast between the range of values. This will impact **both vis templates** (vis-pums-template.Rmd and vis-tract-template.Rmd). This requires the addition of zero as an item in the list of estimates, so that it understood that's where the range should start.
+
+In the vis-pums-template.Rmd script, the changes are reflected on lines 189, 190, and 192. The new range, including zero, also replaces the old range in lines 230 and 239.
+
+The vis-tract-template.Rmd script includes this adjusted code but it is commented out because life expectancy is an exception to the general practice of having the legend begin at zero. If you have any questions, please reach out to me to ask about how to incorporate this change in your code.  
+
 ## October 6, 2023
 A slight adjustment to the update from [September 22, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#september-22-2023). In order to generate the visuals for the website, it requires the script to be `knit` because of the lines of code around 400 and 570 in vis-pums-template.Rmd. 
 

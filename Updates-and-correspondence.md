@@ -1,5 +1,13 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
+
+## October 10, 2023
+An additional adjustment to the update from [September 22, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#september-22-2023) and [October 6, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-6-2023). 
+
+The code was adjusted to require the number of colors and the direction of the color ramp to produce the facet charts. Previously, it was stated that these adjustments were only needed for the vis-pums-template.Rmd, but it is also required for the vis-tract-template.Rmd. 
+
+For the website visuals to reflect the reverse color ramp, `num_colors = 5` and `color_rev = FALSE` were added to lines 366 and 367 in the vis-tract-template.Rmd to set the variables for the visualization functions. Around lines (of the template script) 383/384, 406/407, 544/545, 570/571, add `num_colors = num_colors` and `color_rev = color_rev` which reference the variables and ensure that the colors are correct in the html output (for review) and in the visuals for the webpages. 
+
 ## October 9, 2023
 The legend of the map has been updated to include zero and display more color contrast between the range of values. This will impact **both** vis templates (_vis-pums-template.Rmd_ and _vis-tract-template.Rmd_). This update requires the addition of some more colors to the color ramp so more spread happened and the addition of zero as an item in the list of estimates, so that it understood that's where the range should start.
 

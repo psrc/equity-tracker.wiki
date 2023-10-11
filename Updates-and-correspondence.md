@@ -8,6 +8,8 @@ The code was adjusted to require the number of colors and the direction of the c
 
 For the website visuals to reflect the reverse color ramp, `num_colors = 5` and `color_rev = FALSE` were added to lines 366 and 367 in the vis-tract-template.Rmd to set the variables for the visualization functions. Around lines (of the template script) 383/384, 406/407, 544/545, 570/571, add `num_colors = num_colors` and `color_rev = color_rev` which reference the variables and ensure that the colors are correct in the html output (for review) and in the visuals for the webpages. 
 
+In addition, a slight adjustment from [Octover 9, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-9-2023) - edited the psrc_purple_plus palette (`psrc_purple_plus<-c("#FFFFFF", "#FFFFFF", "#F6CEFC", psrc_colors$purples_inc)`) to reduce amount of white, but maintain color contrast. This has been adjusted in both the vis-pums-template.Rmd and vis-tract-template.Rmd files at line 189.
+
 ## October 9, 2023
 The legend of the map has been updated to include zero and display more color contrast between the range of values. This will impact **both** vis templates (_vis-pums-template.Rmd_ and _vis-tract-template.Rmd_). This update requires the addition of some more colors to the color ramp so more spread happened and the addition of zero as an item in the list of estimates, so that it understood that's where the range should start.
 

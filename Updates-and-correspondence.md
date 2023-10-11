@@ -13,7 +13,7 @@ For the website visuals to reflect the reverse color ramp, `num_colors = 5` and 
 For the map, we edited the psrc_purple_plus palette (`psrc_purple_plus<-c("#FFFFFF", "#FFFFFF", "#F6CEFC", psrc_colors$purples_inc)`) to reduce amount of white, but maintain color contrast. This has been adjusted in both the vis-pums-template.Rmd and vis-tract-template.Rmd files at line 189.
 
 ## October 9, 2023
-The legend of the map has been updated to include zero and display more color contrast between the range of values. This will impact **both** vis templates (_vis-pums-template.Rmd_ and _vis-tract-template.Rmd_). This update requires the addition of some more colors to the color ramp so more spread happened and the addition of zero as an item in the list of estimates, so that it understood that's where the range should start.
+The legend of the map has been updated to include zero and display more color contrast between the range of values. This will impact **both** vis templates (_vis-pums-template.Rmd_ and _vis-tract-template.Rmd_). This update requires the addition of some more colors to the color ramp to include more color variation and the addition of zero as an item in the list of estimates, so that it understood that's where the lower range on the legend should start.
 
 In the vis-pums-template.Rmd script, the changes are reflected on lines 189, 190, and 192. The new range, including zero, also replaces the old range in lines 230 and 239.
 

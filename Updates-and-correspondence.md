@@ -14,7 +14,7 @@ For reference, the three major visualization edits that have been made in the pa
 
 The code was adjusted to require the number of colors and the direction of the color ramp to produce the facet charts. Previously, it was stated that these adjustments were only needed for the vis-pums-template.Rmd, but it is also required for the vis-tract-template.Rmd. 
 
-For the website visuals to reflect the reverse color ramp, `num_colors = 5` and `color_rev = FALSE` were added to lines 366 and 367 in the vis-tract-template.Rmd to set the variables for the visualization functions. Around lines (of the template script) 383/384, 406/407, 544/545, 570/571, add `num_colors = num_colors` and `color_rev = color_rev` which reference the variables and ensure that the colors are correct in the html output (for review) and in the visuals for the webpages. 
+For the website visuals to reflect the reverse color ramp, `num_colors = 5` and `color_rev = FALSE` were added to lines 369 and 370 in the vis-tract-template.Rmd to set the variables for the visualization functions. Around lines (of the template script) 386/387, 409/410, 547/548, 573/574, add `num_colors = num_colors` and `color_rev = color_rev` which reference the variables and ensure that the colors are correct in the html output (for review) and in the visuals for the webpages. 
 
 2. In addition, a slight adjustment to the update from [October 9, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-9-2023).
 
@@ -25,12 +25,12 @@ The legend of the map has been updated to include zero and display more color co
 
 In the vis-pums-template.Rmd script, the changes are reflected on lines 189, 190, and 192. The new range, including zero, also replaces the old range in lines 230 and 239.
 
-The vis-tract-template.Rmd script includes this adjusted code (lines 189, 190, 192, 230, and 240), but it is commented out because life expectancy is an exception to the general practice of having the legend begin at zero. If you have any questions for your indicators, please reach out to me to ask about how to incorporate this change in your code.  
+The vis-tract-template.Rmd script includes this adjusted code (lines 189, 190, 192, 233, and 243), but it is commented out because life expectancy is an exception to the general practice of having the legend begin at zero. If you have any questions for your indicators, please reach out to me to ask about how to incorporate this change in your code.  
 
 ## October 6, 2023
-A slight adjustment to the update from [September 22, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#september-22-2023). In order to generate the visuals for the website, it requires the script to be `knit` because of the lines of code around 400 and 570 in vis-pums-template.Rmd. 
+A slight adjustment to the update from [September 22, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#september-22-2023). In order to generate the visuals for the website, it requires the script to be `knit` because of the lines of code starting around 402 and 575 in vis-pums-template.Rmd (or lines starting around 390 and 553 in the vis-tract-template.Rmd). 
 
-For the website visuals to reflect the reverse color ramp, `num_colors = 2` and `color_rev = TRUE` were added to lines 378 and 379 in the vis-pums-template.Rmd to set the variables for the visualization functions. Around lines 395/396, 418/419, 564/565, 592/593, add `num_colors = num_colors` and `color_rev = color_rev` which reference the variables and ensure that the colors are correct in the html output (for review) and in the visuals for the webpages. 
+For the website visuals to reflect the reverse color ramp, `num_colors = 2` and `color_rev = TRUE` were added to lines 381 and 382 in the vis-pums-template.Rmd to set the variables for the visualization functions. Around lines 398/399, 421/422, 567/568, 595/596, add `num_colors = num_colors` and `color_rev = color_rev` which reference the variables and ensure that the colors are correct in the html output (for review) and in the visuals for the webpages. 
  
 ## October 2, 2023
 Suzanne has added a functionality to `get_acs_recs()` that provides the coefficient of variation and the corresponding data reliability, based on [PSRC's internal guidance](http://aws-linux/mediawiki/index.php/Understanding_Error_and_Determining_Statistical_Significance). This is helpful because it provides a more easily accessible way to add this information to the map labels for PUMS/person-based indicators, without each analyst having to calculate it themselves.
@@ -41,15 +41,15 @@ These edits change portions of the map code and the resulting labels will be sli
 
 1. Re-install tidycensus (`install.packages("tidycensus")`) and pscrcensus (`devtools::install_github('psrc/psrccensus')`)
 
-**data-gen template (pums/tract)**
+**data-gen template**
 
-2. Add the reliability field to the `dplyr::select` code around lines 480/ when filtering for fields of interest
-3. After merging census tract-based data to spatial file, add code that calculates region and county average values around lines 496/ - this could be as simple as group_by/summarise or it may require pulling data from other sources depending on the indicator
+2. Add the reliability field to the `dplyr::select` code around lines 483 (pums) when filtering for fields of interest - this mostly applies to pums-based data because it is not always possible to access/calculate reliability data when data sets are available by tract
+3. After merging census tract-based data to spatial file, add code that calculates region and county average values around lines 496-515 (pums) or 617-641 (tract) - this could be as simple as group_by/summarise or it may require pulling data from other sources depending on the indicator
 4. Generate and save the .rda for the map
 
-**vis-gen template (pums/tract)**
+**vis-gen template**
 
-5. Add adjusted label code around lines 194-207, which includes the region, county, and data reliability information
+5. Add adjusted label code around lines 194-210 (pums) or 200-206 (tract), which includes the region, county, and data reliability information
 
 ## September 29, 2023
 Chris updated the PUMS view in Elmer by adding NULL rows for every `data_year`, `county`, `indicator_type`, `focus_type`, and `focus_attribute` that didn't previously have data associated with it. One widespread example of this is for every `county` and `indicator_type` where the `data_year == 2011`, `focus_type == Disability_cat`, and `focus_attribute == With disability` or `focus_attribute == Without disability`. The reason for this is because PUMS didn't collect data on disability in 2011. To ensure that the x-axis for the charts are consistent across `focus_type` for the facet line charts (same years), we added NULL rows.
@@ -63,7 +63,7 @@ Because the two charts - the facet bar with most recent data (`equity_tracker_co
 
 This means that the code for the PUMS/person-based data will require some adjustements to the chart functions. Two additional arguments: `num_colors=2` and `color_rev=TRUE` ensure that the focus equity group is the darker color and that the two columns will have colors that are distinct enough. 
 
-For reference, these edits have been added to the vis-pums-template script (around lines 380 and 550) and these adjustments will need to be applied to all existing vis scripts that have been created prior to this date. 
+For reference, these edits have been added to the vis-pums-template script (around lines 398-9 and 567-8) and these adjustments will need to be applied to all existing vis scripts that have been created prior to this date. 
 
 ## September 13, 2023
 We are adding a section to the vis script so that the analyst can provide a general explanation about the definition of their indicator and its significance to this project. After data review, this text will be added to the top of the indicator webpage so that users are familiar with the measurement and its connection to equity. 
@@ -94,14 +94,14 @@ After doing the first review round with Brian, I’m editing a few things in the
 
 1. **Add source information under the map** – the basic structure of this is data source, year, data type [example: U.S. Census Bureau, American Community Survey (ACS) 2021 5-Year Public Use Microdata Sample (PUMS)] – you are combining the data (from ACS or wherever) with the shapefile so there will be two sources to list:
  
-      a. vis-pums-template (line 248) – _EXAMPLE: Sources: U.S. Census Bureau, American Community Survey (ACS) 2021 5-Year Estimates; U.S. Census Bureau, Geography Division 2020 TIGER/Line Shapefiles_
+      a. vis-pums-template (line 262) – _EXAMPLE: Sources: U.S. Census Bureau, American Community Survey (ACS) 2021 5-Year Estimates; U.S. Census Bureau, Geography Division 2020 TIGER/Line Shapefiles_
 
-      b. vis-tract-template (line 254) – _EXAMPLE: Sources: U.S. Environmental Protection Agency (EPA) 2021 Toxic Release Inventory (TRI) Program; U.S. Census Bureau, Geography Division 2020 TIGER/Line Shapefiles_
+      b. vis-tract-template (line 266) – _EXAMPLE: Sources: U.S. Environmental Protection Agency (EPA) 2021 Toxic Release Inventory (TRI) Program; U.S. Census Bureau, Geography Division 2020 TIGER/Line Shapefiles_
 2. **Adjust the ‘People with Limited English Proficiency to ‘Household with Limited English Proficiency’**
 
-      a. data-gen-pums-template (line 252 and 273) – “People with Limited English Proficiency” should be changed to “Households with Limited English Proficiency”
+      a. data-gen-pums-template (line 258 and 279) – “People with Limited English Proficiency” should be changed to “Households with Limited English Proficiency”
 
-      b. data-gen-tract-template (line 934 and 945) – “People with Limited English Proficiency” should be changed to “Households with Limited English Proficiency”
+      b. data-gen-tract-template (line 961 and 972) – “People with Limited English Proficiency” should be changed to “Households with Limited English Proficiency”
 3. **A note on numbers/rounding**: 
 
       a. if you’re using % - round to the nearest ‘whole’ percent (30% instead of 30.4%) - no decimals (this has been changed in the vis-template)

@@ -1,13 +1,13 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
-## October 18, 2023
+## October 19, 2023
 Because of the many recent changes made to the scripts, as a result of of the visualization edits, all of the line #s below have been adjusted to reflect the current template scripts - data-gen and vis. 
 
 For reference, the three major visualization edits that have been made in the past month include:
 
-1. **map legend color palette adjustments** ([October 10, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-10-2023), [October 9, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-9-2023))
-2. **facet chart color palette adjustments** ([October 10, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-10-2023), [October 6, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-6-2023), [September 22, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#september-22-2023)) 
-3. **map labels including regional and county context, and reliability rating** ([October 2, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-2-2023))
+1. **map legend color palette adjustments** ([October 10, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-10-2023), [October 9, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-9-2023)) - this impacts vis-pums and vis-tract scripts
+2. **facet chart color palette adjustments** ([October 10, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-10-2023), [October 6, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-6-2023), [September 22, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#september-22-2023)) - this impacts vis-pums and vis-tract scripts
+3. **map labels including regional and county context, and reliability rating** ([October 2, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-2-2023)) - this impats data-gen-pums, data-gen-tract, vis-pums, and vis-tract scripts (for generating the values and for visualizing them)
 
 ## October 10, 2023
 1. An additional adjustment to the update from [September 22, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#september-22-2023) and [October 6, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-6-2023). 

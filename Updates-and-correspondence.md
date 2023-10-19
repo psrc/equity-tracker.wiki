@@ -43,7 +43,7 @@ These edits change portions of the map code and the resulting labels will be sli
 
 **data-gen template**
 
-2. Add the reliability field to the `dplyr::select` code around lines 483 (pums) when filtering for fields of interest - this mostly applies to pums-based data because it is not always possible to access/calculate reliability data when data sets are available by tract
+2. Add the reliability field to the `dplyr::select` code around lines 483 (pums) when filtering for fields of interest - this mostly applies to pums-based data because it is not always possible to access/calculate reliability data when data sets are available by tract (reference available [here](https://psrc.github.io/psrccensus/articles/calculate-reliability-moe-transformed-acs.html#background))
 3. After merging census tract-based data to spatial file, add code that calculates region and county average values around lines 496-515 (pums) or 617-641 (tract) - this could be as simple as group_by/summarise or it may require pulling data from other sources depending on the indicator
 4. Generate and save the .rda for the map
 

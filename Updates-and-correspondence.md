@@ -1,7 +1,7 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
 ## October 27, 2023
-I made an update to the trend line chart so that the lines are thicker and the circles representing the data are larger. This doesn't require any changes to the vis-script, but the vis-script will need to be re-run for all of the indicators where visuals have already been produced. 
+I made an update to the trend line chart so that the lines are thicker and the circles representing the data are larger. This doesn't require any changes to the vis-script because its an adjustment to the equity-tracker-chart.R script (lines 184-5), but the vis-script will need to be re-run for all of the indicators where visuals have already been produced. 
 
 ## October 19, 2023
 Because of the many recent changes made to the scripts, as a result of of the visualization edits, all of the line #s below have been adjusted to reflect the current template scripts - data-gen and vis. 

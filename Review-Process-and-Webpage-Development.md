@@ -50,8 +50,6 @@ With the webpage drafted, the next phase of review can start which includes some
 
 There is an additional thematic-level review form (Y:\Equity Indicators\tracker-webpage-content\X-theme\X-thematic-webpage-review.docx) that only needs to be filled out once after review of the thematic level webpage. Because the place-holder text reflects the economy theme, this may require the reviewer to provide appropriate text for their theme. 
 
-Once the review is completed and the forms have been filled out, the planning reviewer(s) will update the [spreadsheet on Teams](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/IndicatorResearch_08222023.xlsx?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=XFi1iE) (last tab: Production & Review) by adding an 'X' in the appropriate columns (O-P).
-
 
 ### 11. **Webpage update - webpage developer** (indicator webpages)
 Based on the edits made by the planning reviewer(s), the webpage developer will modify the text on the webpage.

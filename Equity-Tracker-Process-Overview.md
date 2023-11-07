@@ -18,5 +18,5 @@ There is a lot of information in the GitHub Wiki to get you started. Please reac
 5. If you run into issues, review [Encountering issues?](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F) or [Updates and correspondence](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence)
 6. Start process outlined in the [Review Process and Webpage Development](https://github.com/psrc/equity-tracker/wiki/Review-Process-and-Webpage-Development) instructions on the GitHub Wiki
 
-## Broad order of operations for analyst:
+## Broad order of operations for planning reviewer:
 1. Read and follow instructions listed in the [Planning Review Process](https://github.com/psrc/equity-tracker/wiki/Planning-Review-Process) page on GitHub Wiki

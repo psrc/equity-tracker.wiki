@@ -29,6 +29,6 @@ If you are re-knitting/re-running multiple scripts to update visuals you will ne
 2. knit script #2, run directory variable chunk in script #2, run two code chunks at the bottom of the script #2
 
 ### 5. Inconsistent line chart x-axis 
-If you have tract-level (place-based) data and there are some years missing, this will impact the x-axis of the line chart. To rectify this....
+If you have tract-level (place-based) data and there are some years missing, this will impact the x-axis of the line chart. To rectify this copy code from [lines 14-45](https://github.com/psrc/equity-tracker/pull/7/files) and paste them in your vis code as its own section above the "# Create Facet Line Chart" section. Adjust the standard_base_year as needed to match the start year of the other facet line charts in your visualizations.
 
 *This should not be an issue for PUMS data, as the view has been updated to include NULL rows for missing data (years/equity groups)

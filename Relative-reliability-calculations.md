@@ -1,3 +1,13 @@
-For most of the PUMS indicators we are generating maps using ACS data tables. 
+For most of the PUMS indicators we are generating maps at the tract-level using the corresponding 5-year ACS data tables. As part of the map we are including the relative reliability ratings to express how much confidence we have in the estimates. More information about [PSRC's internal guidance](http://aws-linux/mediawiki/index.php/Understanding_Error_and_Determining_Statistical_Significance). 
 
-There are two that are using alternate geographies - kindergarten readiness and renter overcrowding. 
+When accessing ACS data using `get_acs_recs()`, the MOE and relative reliability are generated automatically. These relative reliability ratings are then displayed on the map through the hover text. If the ACS data provides the indicator in the correct form, such as median gross rent, nothing additional needs to be done to generate/prepare the data set for visualization. When the ACS data requires additional aggregations/transformations and calculations, the relative reliability values need to re-calculated. This is the case for indicators such as housing cost burden (renters) and homeownership, which require calculating percentages of a (sub)population. 
+* Housing cost burden (renters): the percentage by tract is calculated by dividing the number of renter households that are housing cost burdened by the total number of renter households (with the 'Not computed' households subtracted from the total)
+* Homewonership: the percentage by tract is calculated by dividing the owner-occupied housing units by the total numnber of housing units
+* Overcrowding (renters): the percentage of renters by county who are overcrowded (defined as 1.5+ persons per room) is calculated by dividing the number of households that are 'overcrowded' by the total number of renter households -- this variable may or may not be included in the Equity Tracker because of data reliability issues
+
+Although these three examples represent a proportion of the total population of households, we are generating the relative reliability values using `moe_sum()` instead of `moe_prop()` from the `tidycensus` R package. This means that we are more interested in the reliability of the numerator value, which in some of these instances is extremely small/unreliable, instead of the relationship between the small numerator and the more reliable denominator. This decision was based on a few tracts where the data reliability seemed to improve when using `moe_prop()`, which seemed odd since the values themselves were unreliable. See example below: 
+
+ 
+### Exceptions
+The exception to this is for kindergarten readiness and overcrowding (renters), which use alternative geographies.
+* Kindergarten readiness data is accessed through OSPI, not PUMS, which means that there isn't MOE data available. 

@@ -10,6 +10,9 @@ Welcome to the equity-tracker wiki! This repository contains scripts that create
 ### [Encountering issues?](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F)
 ### [Updates and correspondence](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence)
 
+## Notes
+### [Relative reliability calculations](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F)
+
 ***
 # Data Background
 ## [Accessibility and Distance Metrics set up](https://github.com/psrc/equity-tracker/wiki/Accessibility-and-Distance-Metrics-set-up)

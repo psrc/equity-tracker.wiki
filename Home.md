@@ -11,7 +11,7 @@ Welcome to the equity-tracker wiki! This repository contains scripts that create
 ### [Updates and correspondence](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence)
 
 ## Notes
-### [Relative reliability calculations](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F)
+### [Relative reliability calculations](https://github.com/psrc/equity-tracker/wiki/Relative-reliability-calculations)
 
 ***
 # Data Background

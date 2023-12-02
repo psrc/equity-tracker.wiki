@@ -11,9 +11,9 @@ Although these three examples represent a proportion of the total population of 
 ### **Housing Cost Burden**
 Raw data for two census tracts (2021)
 ![image](https://github.com/psrc/equity-tracker/assets/72169299/09c992dc-f81c-4e7a-8011-c51f7eedb7f0)
-When the rent_burden categories are aggregated to distinguish between rent burdened (>=30%) and not rent burdened (<30%), we can do a rough calculation for census tract 53033000101 - by adding the estimates (107+96+143+391) and dividing by the total number of households subtracted by the 'not_computed' (1561-74), which returns 0.4956288 or 49.56% of renter households in that census tract being cost-burdened. This can be done for census tract 53033000102 as well: (207+34+260+270)/(1339-114)= 0.6293878 or 62.94%.
+When the rent_burden categories are aggregated to distinguish between rent burdened (>=30%) and not rent burdened (<30%), we can do a rough calculation for the share of rent burdened households in census tract 53033000101 - by adding the estimates (107+96+143+391) and dividing by the total number of households subtracted by the 'not_computed' (1561-74), which returns 0.4956288 or 49.56% of renter households in that census tract being cost-burdened. This can be done for census tract 53033000102 as well: (207+34+260+270)/(1339-114)= 0.6293878 or 62.94%.
 
-For each of the rent_burden categories (before aggregation), the numbers are so small that the reliability is low (2 categories rated as 'use with caution,' 1 rated as 'use with extreme caution,' and one that is 'fair').
+For each of the rent_burden categories (before aggregation), the numbers are so small that the reliability is low (53033000101: 2 categories rated as 'use with caution,' 1 rated as 'use with extreme caution,' and one that is 'fair').
 
 When we tried using `moe_prop`
 

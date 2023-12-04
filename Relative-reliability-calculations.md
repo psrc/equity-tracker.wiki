@@ -45,14 +45,11 @@ Using `moe_prop()`:
 ![image](https://github.com/psrc/equity-tracker/assets/72169299/b38b8fd4-3dfb-4d72-9677-76bc7fabeb08)
 ![image](https://github.com/psrc/equity-tracker/assets/72169299/4cda9965-bfc7-49ab-9538-c9aec9e14f09)
 
-When we tried using `moe_prop` the resulting relative reliability score improved to 'good' for both of these test census tracts. The estimates for the census tracts 53033000101 and 53033000102 match the calculations from above. 
-
-
 Using `moe_sum()`:
 ![image](https://github.com/psrc/equity-tracker/assets/72169299/63c6f159-4557-4b60-adbe-47053e4e62af)
 ![image](https://github.com/psrc/equity-tracker/assets/72169299/8c8f341d-5aae-46ff-98cf-060a9fdab1b5)
 
-Using `moe_sum()` calculates relative reliability scores that match the numerator, or number of owner-occupied units, which seems more reasonable. The estimates for the census tracts 53033000101 and 53033000102 match the calculations from above. 
+Using `moe_prop()` and `moe_sum()` calculates relative reliability scores that match the numerator, or number of owner-occupied units, which seems appropriate. The estimates for the census tracts 53033000101 and 53033000102 match the calculations from above. In this case, the values/outputs from the two functions are likely the same because generating home ownership values didn't require calculating a new denominator like it did for housing cost burden.
 
 ## Exceptions
 The exceptions to including relative reliability calculations in the map are for kindergarten readiness and overcrowding (renters), which use alternative geographies and/or ways of generating the values for the map.

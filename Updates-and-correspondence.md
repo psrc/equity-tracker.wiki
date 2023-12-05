@@ -1,5 +1,13 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
+## December 4, 2023
+There are some small edits to the legend in the map of the vis-tract-template.Rmd and vis-pums-template.Rmd scripts. These updates to the map code will ensure that the maximum value in the map legend will include the largest indicator value. Before this change, there were some cases where there were one or two tracts with slightly higher values than the legend displayed beause of rounding defaults. 
+
+1. Check maximum value of data using `summary()` - the output of this will provide some descriptive stats of the indicator (starting around lines 188). Based on the Max. value, set the variable `max_value` to the most reasonable value for the legend - this may require some adjusting based on the data and the way in which the data is rounded. 
+2. Adjust the palette by changing the domain to include the new maximum value, as well as making sure to keep NA as part of the legend for the tracts without data. This will require changing `domain = data_tract$estimate` to `domain = c(min(data_tract$estimate,na.rm = TRUE),max_value, NA)` for the vis-tract-template.Rmd or changing `domain = acs_data_plus_zero` to `domain = c(min(acs_data_plus_zero,na.rm = TRUE),max_value, NA)`
+
+*This update will result in shifting the line numbers below beause of the added lines of code.*
+
 ## November 7, 2023
 Additional code has been developed to fix the inconsistent x-axis issue for the trend line charts for tract-level data, as described in [Encountering issues](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F#5-inconsistent-line-chart-x-axis).
 

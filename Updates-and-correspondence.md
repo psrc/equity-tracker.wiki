@@ -1,5 +1,8 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
+## December 8, 2023
+In the vis scripts (starting ~ line 280) the first `Data call outs` chunks included code that helped analysts calculate county- and region-level values. Because of the code that was added to the data-gen scripts to calculate/generate the county and regional data for the maps (update from [October 2, 2023](https://github.com/psrc/equity-tracker/wiki/Updates-and-correspondence#october-2-2023)), the vis script code is was redundant and has been removed. 
+
 ## December 4, 2023
 There are some small edits to the legend in the map of the vis-tract-template.Rmd and vis-pums-template.Rmd scripts. These updates to the map code will ensure that the maximum value in the map legend will include the largest indicator value. Before this change, there were some cases where there were one or two tracts with slightly higher values than the maximum value displayed in the legend beause of rounding defaults. To incorporate this update there are a steps:
 

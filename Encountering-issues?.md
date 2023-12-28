@@ -37,8 +37,8 @@ If you have tract-level (place-based) data and there are some years missing, thi
 If the data for your map needs a log transformation to make the map color scale meaningful, update your map code in these approximate locations using the lines in the vis-tract-template file as reference:
 
 1. Line 189, add `summary(log(1+tract_data_plus_zero))` to set the max_value for the log transformation
-2. Line 200, update domain to: 'domain = c(min(log(1+tract_data_plus_zero),na.rm = TRUE),max_value, NA))'
+2. Line 200, update domain to: `domain = c(min(log(1+tract_data_plus_zero),na.rm = TRUE),max_value, NA))`
 3. Line 203, when updating var_name, add an * after the new name
-4. Line 237, update fillColor to: 'fillColor = psrc_palette(log(1+tract_data_plus_zero))'
-5. Line 247, update values to: 'values = c(min(log(1+tract_data_plus_zero),na.rm = TRUE),max_value, NA),'
+4. Line 237, update fillColor to: `fillColor = psrc_palette(log(1+tract_data_plus_zero))`
+5. Line 247, update values to: `values = c(min(log(1+tract_data_plus_zero),na.rm = TRUE),max_value, NA),`
 6. Below sources at line 270 add, * Note: color ramp uses log scale

@@ -32,3 +32,13 @@ If you are re-knitting/re-running multiple scripts to update visuals you will ne
 If you have tract-level (place-based) data and there are some years missing, this will impact the x-axis of the line chart. To rectify this copy code from [lines 14-45](https://github.com/psrc/equity-tracker/pull/7/files) and paste them in your vis code as its own section above the "# Create Facet Line Chart" section. Adjust the standard_base_year as needed to match the start year of the other facet line charts in your visualizations.
 
 *This should not be an issue for PUMS data, as the view has been updated to include NULL rows for missing data (years/equity groups)
+
+### 6. Log Transformation for Maps
+If the data for your map needs a log transformation to make the map color scale meaningful, update your map code in these approximate locations using the lines in the vis-tract-template file as reference:
+
+1. Line 189, add 'summary(log(1+tract_data_plus_zero))' to set the max_value for the log transformation
+2. Line 200, update domain to: 'domain = c(min(log(1+tract_data_plus_zero),na.rm = TRUE),max_value, NA))'
+3. Line 203, when updating var_name, add an * after the new name
+4. Line 237, update fillColor to: 'fillColor = psrc_palette(log(1+tract_data_plus_zero))'
+5. Line 247, update values to: 'values = c(min(log(1+tract_data_plus_zero),na.rm = TRUE),max_value, NA),'
+6. Below sources at line 270 add, * Note: color ramp uses log scale

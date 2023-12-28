@@ -41,5 +41,5 @@ If the data for your map needs a log transformation to make the map color scale 
 3. Line 200, for `psrc_palette`, update domain to: `domain = c(min(log(1+tract_data_plus_zero),na.rm = TRUE),max_value, NA))`
 4. Line 203, when updating `var_name`, add an * after the new name
 5. Line 237, for `addPolygons`, update fillColor to: `fillColor = psrc_palette(log(1+tract_data_plus_zero))`
-6. Line 247, for `addLegend_decreasing`, update values to: `values = c(min(log(1+tract_data_plus_zero),na.rm = TRUE),max_value, NA),`
+6. Line 247, for `addLegend_decreasing`, update values to: `values = c(min(log(1+tract_data_plus_zero),na.rm = TRUE),max_value, NA),` and update `labFormat` to `labFormat = labelFormat(transform = function(x) round(exp(1+x),-1))`
 7. Below sources at line 270 add, * Note: color ramp uses log scale

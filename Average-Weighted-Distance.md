@@ -45,7 +45,7 @@ For each of these groups averages are computed for distances to stations/stops f
  - BRT
 
 #### tract_hct_distance.csv
-This file is similar to `blockgroup_hct_distance.csv` but the aggregations are performed at the tract level. The results should be similar but not identical to those comptued using block group definitions. 
+This file is similar to `blockgroup_hct_distance.csv` but the aggregations are performed at the tract level. The results should be similar but not identical to those computed using block group definitions. 
 
 
 #### blockgroup_hct_distance_full.csv

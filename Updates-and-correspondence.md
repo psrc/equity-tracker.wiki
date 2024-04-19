@@ -1,36 +1,41 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
 ## April 19, 2024
-There have been a series of revisions to the visuals and webpages before the soft launch. These are noted in the master spreadsheet's tab "details to check" and the corresponding code edits have been made to the two template files. All of the code for the soft-launch indicators should be updated to reflect these adjustments. There are some edits that are specific for the webpages as well, which will be described below:
+There have been a series of revisions to the visuals and webpages before the soft launch. These are noted in the [master spreadsheet](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/[IndicatorResearch_08222023.xlsx](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/IndicatorResearch_08222023.xlsx?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=W5FWci)?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=W5FWci) tab "details to check" and the corresponding code edits have been made to the two template vis files. All of the vis scripts for the soft-launch indicators should be updated to reflect these adjustments. There are some edits that are specific for the webpages as well, which will be described below:
 
 _General changes_:
-* reorganization of themes/indicators (regional collaboration and health -> regional collaboration; development patterns -> communities & health)
-* simplifying indicator names (Median Household Income -> Household Income) 
+* reorganization of themes/indicators (after extensive conversation with planning colleagues) - folder structure still reflects original organization
+    * regional collaboration and health > regional collaboration
+    * development patterns -> communities & health
+    * voter participation (public services > regional collaboration)
+    * imprisonment (regional collaboration and health > public services)
+    * cardiovascular disease mortality, life expectancy, health insurance, snap participation (regional collaboration and health > public services)
+* simplifying indicator names (Median Household Income -> Household Income) - removing technical terms 
 * consistent source info/format, as described in Y:\Equity Indicators\tracker-webpage-content\source examples.docx
-* removed source info from visuals - commented out [lines 94-96](https://github.com/psrc/equity-tracker/blob/main/data-visualization/equity-tracker-chart-creator.Rmd#L94-L96) in the [equity-tracker-chart-creator.Rmd](https://github.com/psrc/equity-tracker/blob/main/data-visualization/equity-tracker-chart-creator.Rmd) (this just required re-running the scripts)
-* revisions to indicator webpage section headings and chart titles/subtitles, more consistent system for map legends
+* removing source info from visuals - this required commenting out [lines 94-96](https://github.com/psrc/equity-tracker/blob/main/data-visualization/equity-tracker-chart-creator.Rmd#L94-L96) in the [equity-tracker-chart-creator.Rmd](https://github.com/psrc/equity-tracker/blob/main/data-visualization/equity-tracker-chart-creator.Rmd)
+* revisions to indicator webpage section headings and chart titles/subtitles, simplified map legend format
 * visual color changes (map: purple, column chart: orange, line chart: blue)
 
-_In the vis scripts_ - more specific changes to lines of code:
+_In the vis scripts_ - listing specific changes to lines of code:
 
 **person-based** ([vis-pums-template.Rmd](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-pums-template.Rmd)):
 * map legend title ([line 202](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-pums-template.Rmd#L202)) - simplifying indicator name 
 * map source info ([line 268](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-pums-template.Rmd#L268)) - including new source format with table number  
 * column chart color ([line 351](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-pums-template.Rmd#L351)) - orange
 * column chart title/subtitle/source ([lines 354-356]()) - new, more consistent formatting 
-* column chart source ([line 395](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-pums-template.Rmd#L395)) - removing from visual (will be on webpage instead)  
+* column chart source ([line 395](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-pums-template.Rmd#L395)) - removing text from visual (will be on webpage instead)  
 * line chart color ([line 525](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-pums-template.Rmd#L525)) - blue
 * line chart title/subtitle/source ([lines 526-528](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-pums-template.Rmd#L526-L528)) - new, more consistent formatting
-* line chart source ([line 570](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-pums-template.Rmd#L570)) - removing from visual (will be on webpage instead)  
+* line chart source ([line 570](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-pums-template.Rmd#L570)) - removing text from visual (will be on webpage instead)  
 
 **place-based** ([vis-tract-template.Rmd](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-tract-template.Rmd)):
 * map source info ([line 270](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-tract-template.Rmd#L270)) - including new source format with table number  
 * column chart color ([line 350](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-tract-template.Rmd#L350)) - orange
 * column chart title/subtitle/source ([lines 353-355](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-tract-template.Rmd#L353-L355)) - new, more consistent formatting 
-* column chart source ([line 394](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-tract-template.Rmd#L394)) - removing from visual (will be on webpage instead)  
+* column chart source ([line 394](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-tract-template.Rmd#L394)) - removing text from visual (will be on webpage instead)  
 * line chart color ([line 562](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-tract-template.Rmd#L562)) - blue
 * line chart title/subtitle/source ([lines 563-565](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-tract-template.Rmd#L563-L565)) - new, more consistent formatting
-* line chart source ([line 607](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-tract-template.Rmd#L607)) - removing from visual (will be on webpage instead)  
+* line chart sources ([line 607](https://github.com/psrc/equity-tracker/blob/main/data-visualization/vis-tract-template.Rmd#L607)) - removing text from visual (will be on webpage instead)  
 
 _On the webpages_:
 
@@ -40,14 +45,15 @@ _On the webpages_:
 **theme pages**
 * remove photo
 * reorder related indicator icons - alphabetical
-* revisions to the resources section
+* revisions to the resources section - less circular PSRC references 
 
 **indicator pages**
-* links to external data sources (depending on data source)
-* section links for navigating
+* links to external data sources (depending on data source) in intro text
+* section links for navigating below intro and below each section
+* renamed sections: ...Map, ...Now, ...Trend
 * insights & analysis sections distinguished in green 
-* source information moved from charts to webpage HTML
-* more standardized note language below charts (depending on data source)
+* source(s) information moved from charts to webpage HTML
+* more standardized note language below charts (depending on data source - describing quintiles, missing data)
 
 ## April 2, 2024
 In vis-tract-template.Rmd, we added the chunk of code between [lines 516-560](https://github.com/psrc/equity-tracker/blob/main/data-visualization/tracker-webpage-content/a-regional-health-collaboration/a01-life-expectancy/a01-vis-life-expectancy.Rmd#L516C1-L560C4), before the "Create Facet Line Chart" code chunk. This is to ensure that x-axis years are consistent across all facets, regardless if there are data available, for example, data for people with a disability is not available in 2010 and data for households with limited English proficiency is not available for 2010 and 2015. 

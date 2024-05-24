@@ -5,5 +5,6 @@ It's good practice to examine the [variable changes and data dictionary](https:/
 
 
 **[ETL script for OSPI](https://github.com/psrc/equity-tracker/blob/main/data_development/get_ospi_equity_indicators.R)**  
-Because each year's URL uses a random code rather than a pattern, you must search for "Report Card WaKids" at https://data.wa.gov/
+This uses the Socrata API from data.wa.gov, which is great. However, because each year's URL uses a random code rather than a pattern, for years not already captured, you'll need to search for "Report Card WaKids" at https://data.wa.gov/, click "API docs", and look for the API target URL to copy and supply as parameter to the `get_k_readiness()` function.
 
+![image](https://github.com/psrc/equity-tracker/assets/7563683/e59e51f2-10f3-4caa-8ead-f632c38b210f)

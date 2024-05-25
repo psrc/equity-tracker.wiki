@@ -18,4 +18,4 @@ Welcome to the equity-tracker wiki! This repository contains scripts that create
 ## [Average Weighted Distance to HCT](https://github.com/psrc/equity-tracker/tree/main/data_development/distance)
 ## [Households Near HCT](https://github.com/psrc/equity-tracker/wiki/Households-Near-HCT)
 ## [Census tract equity quintiles: API to Elmer](https://github.com/psrc/equity-tracker/wiki/tract-quintile-etl)
-## [PUMS & OSPI indicators: API to Elmer](https://github.com/psrc/equity-tracker/wiki/pums-ospi-etl)
+## [PUMS & OSPI indicators: API to Elmer](https://github.com/psrc/equity-tracker/wiki/PUMS-&-OSPI-ETL)

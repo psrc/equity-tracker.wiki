@@ -7,7 +7,7 @@ Welcome to the equity-tracker wiki! This repository contains scripts that create
 ### 2.a) [Planning Review Process](https://github.com/psrc/equity-tracker/wiki/Planning-Review-Process)
 
 ## Documentation
-### PUMS update
+### [PUMS update process](https://github.com/psrc/equity-tracker/wiki/PUMS-update-process)
 
 ## Help
 ### [Encountering issues?](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F)

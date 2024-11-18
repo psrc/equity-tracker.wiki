@@ -1,4 +1,4 @@
-**Equity Tracker Update Process**
+**Equity Tracker Update Process (October 2024)**
 
 ### OPTIONAL, but recommended for file management
 1. Navigate to the [update tab in the indicator spreadsheet](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/IndicatorResearch_08222023.xlsx?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=B0kXOm&nav=MTVfezNCQzBFQjM0LTY0NUMtNDQ3My05NTIzLUZCOURCMTEwN0MxQX0) and add your name and the date  next to the indicator you are updating

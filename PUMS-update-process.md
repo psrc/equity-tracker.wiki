@@ -23,7 +23,9 @@ _These new folders should be added to the indicator folder and should not replac
     * Knit vis script (x2) by adjusting the output type around line 47 and choosing the corresponding knit output format > .html and .docx files
     * Run the code chunks at the end of the vis script (under the ‘Transfer Files’ heading)
 6.  Update the tab in the indicator spreadsheet and message group about reviewing
-Review and update webpage (Mary and Kristin have editor permissions)
+
+
+### Review and update webpage (Mary and Kristin have editor permissions)
 7.  Update the webpage text from .html and review new numbers and charts on webpage
     * Updating the data callouts, insights and analysis from the .html
     * Updating the source information – year spans under the map/charts

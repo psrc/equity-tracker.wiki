@@ -1,9 +1,13 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
 ## October/November 2024
-The PUMS/OSPI indicators are being updated to 2022. This has involved developing a workflow to replace existing files and visuals with the updated ones. As part of this process the template file for data-gen and vis were revised and available in GitHub: . 
+The PUMS/OSPI indicators are being updated to 2022. This has involved developing a workflow to replace existing files and visuals with the updated ones. As part of this process the template file for data-gen and vis were revised and are available in [GitHub](https://github.com/psrc/equity-tracker/tree/main/data-visualization). 
 
 Notes about updating these indicators are in available in this wiki: Documentation > [PUMS update process](https://github.com/psrc/equity-tracker/wiki/PUMS-update-process). 
+
+Running these scripts is similar to before, but should be slightly shorter/more efficient, with common code (across all indicators) saved and referenced in a [supplemental script](https://github.com/psrc/equity-tracker/blob/main/data-visualization/equity-tracker-supplemental-script.R).
+
+
 
 ## April 19, 2024
 There have been a series of revisions to the visuals and webpages before the soft launch. These are noted in the [master spreadsheet](https://psrcwa.sharepoint.com/:x:/r/sites/EquityDashboardResearch/Shared%20Documents/General/Indicator%20Selection%20Process/IndicatorResearch_08222023.xlsx?d=w7c9a0a4ea9a84f2aa0693acbf2ff941a&csf=1&web=1&e=W5FWci) tab "details to check" and the corresponding code edits have been made to the two template vis files. All of the vis scripts for the soft-launch indicators should be updated to reflect these adjustments. There are some edits that are specific for the webpages as well, which will be described below:

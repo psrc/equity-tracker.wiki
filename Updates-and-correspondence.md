@@ -5,7 +5,7 @@ The PUMS/OSPI indicators are being updated to 2022. This has involved developing
 
 Notes about updating these indicators are in available in this wiki: Documentation > [PUMS update process](https://github.com/psrc/equity-tracker/wiki/PUMS-update-process). 
 
-Running these scripts is similar to before, with some small differences. Analysts new to this process should still review the background information on the two scripts.  
+Running these scripts is similar to before, with some small differences. Analysts new to this process should still review the [background information](https://github.com/psrc/equity-tracker/wiki/Data-Generation-and-Visualization#4-set-up-and-runknit-rmarkdown-files-rstudio) on the two scripts.  
 * The data-gen script is shorter and more efficient by incorporating more functional programming principles. Warning messages and iterative code was added to the data review phase to hopefully make it easier for analysts to QC the data. 
 * The vis script includes additional code chunks at the end that need to be run (after knitting). These code chunks help to save/transfer/clean the GitHub and network folders so that the older data and outputs are saved in an archive folder, while the new, updated data and outputs are saved in the general folders. This workflow was developed in order to ensure that the webpages could continue to pull the visuals without any adjustments to the address paths. 
 

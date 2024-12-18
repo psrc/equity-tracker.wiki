@@ -1,12 +1,15 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
 ## October/November 2024
-The PUMS/OSPI indicators are being updated to 2022. This has involved developing a workflow to replace existing files and visuals with the updated ones. As part of this process the template file for data-gen and vis were revised and are available in [GitHub](https://github.com/psrc/equity-tracker/tree/main/data-visualization). 
+The PUMS/OSPI indicators are being updated to 2022. This has involved developing a workflow to replace existing files and visuals with the updated ones. As part of this process the template data-gen and vis scripts were revised and are available in [GitHub](https://github.com/psrc/equity-tracker/tree/main/data-visualization). 
 
 Notes about updating these indicators are in available in this wiki: Documentation > [PUMS update process](https://github.com/psrc/equity-tracker/wiki/PUMS-update-process). 
 
-Running these scripts is similar to before, but should be slightly shorter/more efficient, with common code (across all indicators) saved and referenced in a [supplemental script](https://github.com/psrc/equity-tracker/blob/main/data-visualization/equity-tracker-supplemental-script.R).
+Running these scripts is similar to before, with some small differences. Analysts new to this process should still review the background information on the two scripts.  
+* The data-gen script is shorter and more efficient by incorporating more functional programming principles. Warning messages and iterative code was added to the data review phase to hopefully make it easier for analysts to QC the data. 
+* The vis script includes additional code chunks at the end that need to be run (after knitting). These code chunks help to save/transfer/clean the GitHub and network folders so that the older data and outputs are saved in an archive folder, while the new, updated data and outputs are saved in the general folders. This workflow was developed in order to ensure that the webpages could continue to pull the visuals without any adjustments to the address paths. 
 
+In both scripts, code that was common across all indicators saved and referenced in a [supplemental script](https://github.com/psrc/equity-tracker/blob/main/data-visualization/equity-tracker-supplemental-script.R).
 
 
 ## April 19, 2024

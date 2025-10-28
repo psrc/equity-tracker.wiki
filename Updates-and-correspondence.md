@@ -3,7 +3,7 @@ We are keeping a log of the updates and changes that have been made to process/i
 ## October 2025
 While the majority of indicators are being updated with new visuals, there are some that are being generated for the first time (voter participation). To accommodate these new indicators, comments have been added to the template data-gen and vis scripts to describe which chunks are necessary to run if its an update or if it's a new indicator. These updates are available in [GitHub](https://github.com/psrc/equity-tracker/tree/main/data-visualization). 
 
-The changes are made to the additional code chunks at the end of the scripts that need to be run to organize the files/outputs (html, docx, etc.). 
+These minor changes were made to the additional code chunks at the end of the scripts that need to be run to organize the files/outputs (html, docx, etc.). 
 
 ## October/November 2024
 The PUMS/OSPI indicators are being updated to 2022. This has involved developing a workflow to replace existing files and visuals with the updated ones. As part of this process the template data-gen and vis scripts were revised and are available in [GitHub](https://github.com/psrc/equity-tracker/tree/main/data-visualization). 

@@ -1,5 +1,8 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
+## November 2025
+Ahead of the 2024 PUMS update, there have been adjustments to the vis script to accommodate our archiving process.
+
 ## October 2025
 While the majority of indicators are being updated with new visuals, there are some that are being generated for the first time (voter participation). To accommodate these new indicators, comments have been added to the template data-gen and vis scripts to describe which chunks are necessary to run if its an update or if it's a new indicator. These updates are available in [GitHub](https://github.com/psrc/equity-tracker/tree/main/data-visualization). 
 

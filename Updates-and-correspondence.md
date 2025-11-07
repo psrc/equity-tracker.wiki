@@ -1,7 +1,13 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
-## November 2025
-Ahead of the 2024 PUMS update, there have been adjustments to the vis script to accommodate our archiving process.
+## November 7, 2025
+Ahead of the 2024 PUMS update, there have been adjustments to the vis scripts to accommodate our archiving process. These edits have been made so that each previous set of files associated with an indicator (.html, .docx, rda-data, webpage-html-outputs) is retained within a year-specific subfolder, within the indicator's archive folder (ex: Y:\Equity Indicators\tracker-webpage-content\f-economy\f01-median-income\archive\2022). The changes have been applied to both the vis-pums-template-update.Rmd and the vis-tract-template-update.Rmd. 
+
+The major edits are in two locations:
+1. Around line 65 in both scripts, the analyst needs to establish which year was the most recent update (not the current update) - this will set a variable which will be used to create a subfolder within the indicator's archive folder. 
+2. Around line 653 in the vis-pums-template-update.Rmd and around line 734 in the vis-tract-template-update.Rmd - both in the _'Copy files from Y drive/indicator folder > Y drive/indicator/archive folder'_ section - there are 2 additions. The first adds the year-specific subfolder within the indicator's archive folder. The second sets the archive folder to be that year-specific subfolder so that the older versions are organized by year. 
+
+In order to initiate this process, there was some manual work that needed to be done for each indicator's archive folder. Because there had already been one update (2021 > 2022), the files in the archive folder were moved to the year-specific subfolder to prepare for the upcoming update. For these cases, the '2022' folder did not need to be created because that is included as part of the script (see above #2). 
 
 ## October 2025
 While the majority of indicators are being updated with new visuals, there are some that are being generated for the first time (voter participation). To accommodate these new indicators, comments have been added to the template data-gen and vis scripts to describe which chunks are necessary to run if its an update or if it's a new indicator. These updates are available in [GitHub](https://github.com/psrc/equity-tracker/tree/main/data-visualization). 

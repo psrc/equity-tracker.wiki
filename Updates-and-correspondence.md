@@ -1,5 +1,14 @@
 We are keeping a log of the updates and changes that have been made to process/inputs/outputs. Please pay attention to the dates - if you are starting after the date heading, you can (most likely) disregard the information below it because the updates will have already been made to the template files and the documentation.
 
+## May 20, 2026
+As of May 12, 2026, the Census Bureau requires an API key be used with all queries that are made to the Census Data API. Because the function `get_acs_recs()` relies on Census data, this update impacts our workflow. Keys can be requested at this [link](https://api.census.gov/data/key_signup.html). Because of this change, it requires an adjustment to the scripts that call ACS data - the data-gen scripts for PUMS indicators. After requesting and receiving the API key, you need to add your API key to .Renviron, which requires installing the tidycensus package.
+
+`install.packages("tidycensus") `   
+`library(tidycensus)`  
+`census_api_key("[API key inside the quotation marks]", install = TRUE, overwrite=TRUE)`
+
+The example code only needs to be run once in the console, so the template data-gen file hasn't been updated with this code. Replace all of the text between the quotation marks with the API key you received in your email. 
+
 ## February 12, 2026
 When updating indicators, we will be adding the units to the map legend for additional clarity. Some of the maps include the units in the hover text and some do not. For now we are updating the legend and leaving the hover text as is. The HTML for the legend title is adjusted to add a subtitle - slightly smaller with some additional spacing. The two template scripts (vis-tract-template-update.Rmd and vis-pums-template-update.Rmd) have been updated at lines 123 and 121, respectively. These changes can be implemented as indicators are updated with new data.   
 

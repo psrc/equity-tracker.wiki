@@ -1,0 +1,1 @@
+Some notes when creating a webpage for a new indicator.

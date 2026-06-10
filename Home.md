@@ -8,7 +8,7 @@ Welcome to the equity-tracker wiki! This repository contains scripts that create
 
 ## Documentation
 ### [PUMS update process](https://github.com/psrc/equity-tracker/wiki/PUMS-update-process)
-### [Creating an indicator webpage]() 
+### [Creating an indicator webpage](https://github.com/psrc/equity-tracker/wiki/Creating-an-indicator-webpage) 
 
 ## Help
 ### [Encountering issues?](https://github.com/psrc/equity-tracker/wiki/Encountering-issues%3F)

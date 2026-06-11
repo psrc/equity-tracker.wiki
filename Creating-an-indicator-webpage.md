@@ -21,7 +21,7 @@ To generate a webpage for a new indicator we are cloning an already existing web
 9. When the webpage is finalized, select the 'Published' checkbox and click the 'Save' button
 10. Navigate to the indicator's theme summary page to update the navigation link and icon within the 'Indicators' section
 11. Click the 'Edit' button along the top of the webpage (below banner and above the theme/indicator navigation)
-12. Within the 'Content' drop down section, click on the 'Related Indicators' drowp down section > Click the 'Add Indicator' button to fill in 'Icon' and 'Indicator' fields - font awesome icons can be found [here](https://fontawesome.com/v4/icons/) 
+12. Within the 'Content' drop down section, click on the 'Related Indicators' drowp down section > Click the 'Add Indicator' button to fill in 'Icon' and 'Indicator' fields - font awesome icons can be found [here](https://fontawesome.com/v4/icons/) or [here](https://fontawesome.com/search)
 
 
 *If you cloned an indicator that belongs to a different theme, please contact Carolyn about changing the banner image to match the correct theme banner image - all indicator pages within a theme have the same banner image and all themes imclude a unique banner image. It is not possible to download the banner image from another indicator page, so it would require additional work to access the same image that is associated with the specific theme.

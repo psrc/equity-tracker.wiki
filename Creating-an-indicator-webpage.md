@@ -7,7 +7,7 @@ To generate a webpage for a new indicator we are cloning an already existing web
 ## Considerations
 * Do you have permission and the credentials to make edits to the PSRC website?
 * Have the indicator's map and chart(s) been saved to the website folder (\\WEB\website_data\equity-tracker-webpages)?
-* Does your indicator have trend data? If there is trend data, it i
+* Does your indicator have trend data (3 visuals) or does it only have current data (2 visuals) - this will determine which indicator page you may want to clone - it's easier to delete sections than add them
 
 ## Workflow
 1. [Login](https://www.psrc.org/user/login?access=psrc777) to have editing access with your provided username and password
